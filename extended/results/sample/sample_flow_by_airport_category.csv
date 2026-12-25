@@ -1,0 +1,49 @@
+﻿stage,airport,industry,industry_label,ids,store_months,first_month,last_month
+all_recorded,Airport_A,면세점업,Duty-free,6,101,2018-01,2022-05
+all_recorded,Airport_A,식음료업,F&B,68,1789,2018-01,2022-05
+all_recorded,Airport_A,판매업,Retail,13,345,2018-01,2022-05
+all_recorded,Airport_B,면세점업,Duty-free,7,117,2018-01,2022-05
+all_recorded,Airport_B,식음료업,F&B,61,930,2018-01,2022-05
+all_recorded,Airport_B,판매업,Retail,38,534,2018-01,2022-05
+all_recorded,Airport_C,면세점업,Duty-free,5,119,2018-01,2022-05
+all_recorded,Airport_C,식음료업,F&B,39,869,2018-01,2022-05
+all_recorded,Airport_C,판매업,Retail,11,208,2018-01,2022-05
+all_recorded,All airports,면세점업,Duty-free,18,337,2018-01,2022-05
+all_recorded,All airports,식음료업,F&B,168,3588,2018-01,2022-05
+all_recorded,All airports,판매업,Retail,62,1087,2018-01,2022-05
+positive_activity,Airport_A,면세점업,Duty-free,6,98,2018-01,2022-05
+positive_activity,Airport_A,식음료업,F&B,68,1789,2018-01,2022-05
+positive_activity,Airport_A,판매업,Retail,12,344,2018-01,2022-05
+positive_activity,Airport_B,면세점업,Duty-free,7,116,2018-01,2022-05
+positive_activity,Airport_B,식음료업,F&B,58,925,2018-01,2022-05
+positive_activity,Airport_B,판매업,Retail,36,529,2018-01,2022-05
+positive_activity,Airport_C,면세점업,Duty-free,5,114,2018-01,2022-05
+positive_activity,Airport_C,식음료업,F&B,38,867,2018-01,2022-05
+positive_activity,Airport_C,판매업,Retail,11,208,2018-01,2022-05
+positive_activity,All airports,면세점업,Duty-free,18,328,2018-01,2022-05
+positive_activity,All airports,식음료업,F&B,164,3581,2018-01,2022-05
+positive_activity,All airports,판매업,Retail,59,1081,2018-01,2022-05
+original_prepost_log,Airport_A,면세점업,Duty-free,3,80,2018-01,2022-05
+original_prepost_log,Airport_A,식음료업,F&B,39,1443,2018-01,2022-05
+original_prepost_log,Airport_A,판매업,Retail,7,271,2018-01,2022-05
+original_prepost_log,Airport_B,면세점업,Duty-free,2,53,2018-05,2022-05
+original_prepost_log,Airport_B,식음료업,F&B,20,497,2018-01,2022-05
+original_prepost_log,Airport_B,판매업,Retail,12,270,2018-01,2022-05
+original_prepost_log,Airport_C,면세점업,Duty-free,2,76,2018-01,2022-05
+original_prepost_log,Airport_C,식음료업,F&B,23,621,2018-01,2022-05
+original_prepost_log,Airport_C,판매업,Retail,5,115,2018-01,2022-05
+original_prepost_log,All airports,면세점업,Duty-free,7,209,2018-01,2022-05
+original_prepost_log,All airports,식음료업,F&B,82,2561,2018-01,2022-05
+original_prepost_log,All airports,판매업,Retail,24,656,2018-01,2022-05
+passenger_matched_log,Airport_A,면세점업,Duty-free,3,79,2018-01,2022-05
+passenger_matched_log,Airport_A,식음료업,F&B,37,1421,2018-01,2022-05
+passenger_matched_log,Airport_A,판매업,Retail,7,269,2018-01,2022-05
+passenger_matched_log,Airport_B,면세점업,Duty-free,2,53,2018-05,2022-05
+passenger_matched_log,Airport_B,식음료업,F&B,17,411,2018-01,2022-05
+passenger_matched_log,Airport_B,판매업,Retail,11,250,2018-01,2022-05
+passenger_matched_log,Airport_C,면세점업,Duty-free,2,76,2018-01,2022-05
+passenger_matched_log,Airport_C,식음료업,F&B,22,611,2018-01,2022-05
+passenger_matched_log,Airport_C,판매업,Retail,5,115,2018-01,2022-05
+passenger_matched_log,All airports,면세점업,Duty-free,7,208,2018-01,2022-05
+passenger_matched_log,All airports,식음료업,F&B,76,2443,2018-01,2022-05
+passenger_matched_log,All airports,판매업,Retail,23,634,2018-01,2022-05

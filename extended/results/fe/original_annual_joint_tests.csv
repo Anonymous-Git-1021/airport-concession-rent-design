@@ -1,0 +1,19 @@
+﻿sample,outcome,comparison,restrictions,covariance_rank,min_eigenvalue,F,df_num,df_denom,p,status,period
+original,sales,Retail minus F&B,3,3,0.002917205031142984,1.27711228995154,3,52,0.2919173525231525,approximate cluster Wald F,
+original,sales,Duty-free minus F&B,3,3,0.2354480093886937,39.284781399041336,3,52,2.110385010166901e-13,approximate cluster Wald F,
+original,sales,Duty-free minus Retail,3,3,0.24606143893883733,41.2143191547843,3,52,8.890537891948082e-14,approximate cluster Wald F,
+original,sales,all three categories equal,2,2,0.01783667373220145,5.817851747566612,2,52,0.005246441619146207,approximate cluster Wald F; sparse duty-free support,2020
+original,sales,all three categories equal,2,2,0.0332909120451814,24.213616665273793,2,52,3.6978387914181825e-08,approximate cluster Wald F; sparse duty-free support,2021
+original,sales,all three categories equal,2,2,0.02529722277157422,43.93624278132573,2,52,6.715020313447148e-12,approximate cluster Wald F; sparse duty-free support,2022
+original,transactions,Retail minus F&B,3,3,0.0023076726839678916,0.5350859308334824,3,52,0.6602922916183014,approximate cluster Wald F,
+original,transactions,Duty-free minus F&B,3,3,0.12934264356364084,66.80647220216173,3,52,7.56836972678472e-18,approximate cluster Wald F,
+original,transactions,Duty-free minus Retail,3,3,0.14993222460997843,64.39585064909011,3,52,1.6056248060705328e-17,approximate cluster Wald F,
+original,transactions,all three categories equal,2,2,0.020306005153801626,5.008305259251791,2,52,0.010253644286571823,approximate cluster Wald F; sparse duty-free support,2020
+original,transactions,all three categories equal,2,2,0.0359519241378954,30.471009775362454,2,52,1.7451897545569944e-09,approximate cluster Wald F; sparse duty-free support,2021
+original,transactions,all three categories equal,2,2,0.02734547103366069,36.5885170320598,2,52,1.2034993149529993e-10,approximate cluster Wald F; sparse duty-free support,2022
+original,avg_ticket,Retail minus F&B,3,3,0.00012255681310847322,2.3816422587128447,3,52,0.0800237181023747,approximate cluster Wald F,
+original,avg_ticket,Duty-free minus F&B,3,3,0.006831060884321866,1.0184053401246098,3,52,0.3920857218597712,approximate cluster Wald F,
+original,avg_ticket,Duty-free minus Retail,3,3,0.005817529514563936,0.6408428584056539,3,52,0.5921876566808669,approximate cluster Wald F,
+original,avg_ticket,all three categories equal,2,2,0.0016690921577438038,3.419015222893361,2,52,0.04026944476172464,approximate cluster Wald F; sparse duty-free support,2020
+original,avg_ticket,all three categories equal,2,2,0.0019800852566013863,2.911289999781561,2,52,0.06332173813734947,approximate cluster Wald F; sparse duty-free support,2021
+original,avg_ticket,all three categories equal,2,2,0.001886450633939673,3.6816920058763087,2,52,0.031959651565072106,approximate cluster Wald F; sparse duty-free support,2022

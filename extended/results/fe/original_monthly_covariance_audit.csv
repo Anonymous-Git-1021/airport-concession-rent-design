@@ -1,0 +1,6 @@
+﻿sample,frequency,outcome,component,min_eigenvalue,nonpositive_diagonals,full_design_rank,n_obs,n_ids,n_yearmonths,df_t
+original,monthly,sales,store,-1.4912941190967105e-15,0,211,3426,113,53,52
+original,monthly,sales,time,-5.823060707759971e-16,0,211,3426,113,53,52
+original,monthly,sales,intersection,0.0003240387810032084,0,211,3426,113,53,52
+original,monthly,sales,two,-0.89315661731749,4,211,3426,113,53,52
+original,monthly,sales,plus,-7.310223197982322e-16,0,211,3426,113,53,52

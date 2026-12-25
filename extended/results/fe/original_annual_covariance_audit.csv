@@ -1,0 +1,16 @@
+﻿sample,frequency,outcome,component,min_eigenvalue,nonpositive_diagonals,full_design_rank,n_obs,n_ids,n_yearmonths,df_t
+original,annual,sales,store,0.0010875020176588398,0,133,3426,113,53,52
+original,annual,sales,time,0.00016253869613325713,0,133,3426,113,53,52
+original,annual,sales,intersection,0.0007624077092171166,0,133,3426,113,53,52
+original,annual,sales,two,0.0014105354754121227,0,133,3426,113,53,52
+original,annual,sales,plus,0.002517162564989277,0,133,3426,113,53,52
+original,annual,transactions,store,0.0011781708690546179,0,133,3426,113,53,52
+original,annual,transactions,time,0.00015405125441364225,0,133,3426,113,53,52
+original,annual,transactions,intersection,0.0007930008197236724,0,133,3426,113,53,52
+original,annual,transactions,two,0.0010928524774074279,0,133,3426,113,53,52
+original,annual,transactions,plus,0.002172999159584162,0,133,3426,113,53,52
+original,annual,avg_ticket,store,2.1949385540243915e-05,0,133,3426,113,53,52
+original,annual,avg_ticket,time,2.627319026378171e-05,0,133,3426,113,53,52
+original,annual,avg_ticket,intersection,4.1906848364283176e-05,0,133,3426,113,53,52
+original,annual,avg_ticket,two,5.6290213462221726e-05,0,133,3426,113,53,52
+original,annual,avg_ticket,plus,0.00010381743055340193,0,133,3426,113,53,52

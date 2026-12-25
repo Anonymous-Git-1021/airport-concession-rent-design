@@ -1,0 +1,121 @@
+﻿sample,airport,industry,cap,floor,months,positive_months,observed_zero_sales_months,observed_negative_sales_months,absent_months,feasible_positive_months,min_positive_index,all_available_positive_months_feasible,full_29_month_positive_path,maximum_floor_at_cap_on_positive_subpath
+all_recorded_changing_composition,Airport_A,면세점업,1.5,0.8,20,17,0,3,9,1,0.00016656479480246935,False,False,0.000249847192203704
+all_recorded_changing_composition,Airport_A,면세점업,2.0,0.8,20,17,0,3,9,2,0.00016656479480246935,False,False,0.0003331295896049387
+all_recorded_changing_composition,Airport_A,면세점업,3.0,0.8,20,17,0,3,9,2,0.00016656479480246935,False,False,0.000499694384407408
+all_recorded_changing_composition,Airport_A,면세점업,2.0,0.5,20,17,0,3,9,2,0.00016656479480246935,False,False,0.0003331295896049387
+all_recorded_changing_composition,Airport_A,면세점업,3.0,0.5,20,17,0,3,9,2,0.00016656479480246935,False,False,0.000499694384407408
+all_recorded_changing_composition,Airport_A,식음료업,1.5,0.8,29,29,0,0,0,22,0.2990265045855059,False,True,0.44853975687825887
+all_recorded_changing_composition,Airport_A,식음료업,2.0,0.8,29,29,0,0,0,26,0.2990265045855059,False,True,0.5980530091710118
+all_recorded_changing_composition,Airport_A,식음료업,3.0,0.8,29,29,0,0,0,29,0.2990265045855059,True,True,0.8970795137565177
+all_recorded_changing_composition,Airport_A,식음료업,2.0,0.5,29,29,0,0,0,29,0.2990265045855059,True,True,0.5980530091710118
+all_recorded_changing_composition,Airport_A,식음료업,3.0,0.5,29,29,0,0,0,29,0.2990265045855059,True,True,0.8970795137565177
+all_recorded_changing_composition,Airport_A,판매업,1.5,0.8,29,29,0,0,0,26,0.4295822594848731,False,True,0.6443733892273097
+all_recorded_changing_composition,Airport_A,판매업,2.0,0.8,29,29,0,0,0,29,0.4295822594848731,True,True,0.8591645189697462
+all_recorded_changing_composition,Airport_A,판매업,3.0,0.8,29,29,0,0,0,29,0.4295822594848731,True,True,1.0
+all_recorded_changing_composition,Airport_A,판매업,2.0,0.5,29,29,0,0,0,29,0.4295822594848731,True,True,0.8591645189697462
+all_recorded_changing_composition,Airport_A,판매업,3.0,0.5,29,29,0,0,0,29,0.4295822594848731,True,True,1.0
+all_recorded_changing_composition,Airport_B,면세점업,1.5,0.8,29,29,0,0,0,26,0.38947429638564907,False,True,0.5842114445784736
+all_recorded_changing_composition,Airport_B,면세점업,2.0,0.8,29,29,0,0,0,28,0.38947429638564907,False,True,0.7789485927712981
+all_recorded_changing_composition,Airport_B,면세점업,3.0,0.8,29,29,0,0,0,29,0.38947429638564907,True,True,1.0
+all_recorded_changing_composition,Airport_B,면세점업,2.0,0.5,29,29,0,0,0,29,0.38947429638564907,True,True,0.7789485927712981
+all_recorded_changing_composition,Airport_B,면세점업,3.0,0.5,29,29,0,0,0,29,0.38947429638564907,True,True,1.0
+all_recorded_changing_composition,Airport_B,식음료업,1.5,0.8,29,29,0,0,0,26,0.3790600044009152,False,True,0.5685900066013728
+all_recorded_changing_composition,Airport_B,식음료업,2.0,0.8,29,29,0,0,0,28,0.3790600044009152,False,True,0.7581200088018304
+all_recorded_changing_composition,Airport_B,식음료업,3.0,0.8,29,29,0,0,0,29,0.3790600044009152,True,True,1.0
+all_recorded_changing_composition,Airport_B,식음료업,2.0,0.5,29,29,0,0,0,29,0.3790600044009152,True,True,0.7581200088018304
+all_recorded_changing_composition,Airport_B,식음료업,3.0,0.5,29,29,0,0,0,29,0.3790600044009152,True,True,1.0
+all_recorded_changing_composition,Airport_B,판매업,1.5,0.8,29,29,0,0,0,25,0.3334053931545911,False,True,0.5001080897318867
+all_recorded_changing_composition,Airport_B,판매업,2.0,0.8,29,29,0,0,0,28,0.3334053931545911,False,True,0.6668107863091822
+all_recorded_changing_composition,Airport_B,판매업,3.0,0.8,29,29,0,0,0,29,0.3334053931545911,True,True,1.0
+all_recorded_changing_composition,Airport_B,판매업,2.0,0.5,29,29,0,0,0,29,0.3334053931545911,True,True,0.6668107863091822
+all_recorded_changing_composition,Airport_B,판매업,3.0,0.5,29,29,0,0,0,29,0.3334053931545911,True,True,1.0
+all_recorded_changing_composition,Airport_C,면세점업,1.5,0.8,28,23,2,3,1,1,0.0012284692787045426,False,False,0.001842703918056814
+all_recorded_changing_composition,Airport_C,면세점업,2.0,0.8,28,23,2,3,1,1,0.0012284692787045426,False,False,0.002456938557409085
+all_recorded_changing_composition,Airport_C,면세점업,3.0,0.8,28,23,2,3,1,2,0.0012284692787045426,False,False,0.003685407836113628
+all_recorded_changing_composition,Airport_C,면세점업,2.0,0.5,28,23,2,3,1,2,0.0012284692787045426,False,False,0.002456938557409085
+all_recorded_changing_composition,Airport_C,면세점업,3.0,0.5,28,23,2,3,1,2,0.0012284692787045426,False,False,0.003685407836113628
+all_recorded_changing_composition,Airport_C,식음료업,1.5,0.8,29,29,0,0,0,1,0.12019986380867834,False,True,0.18029979571301752
+all_recorded_changing_composition,Airport_C,식음료업,2.0,0.8,29,29,0,0,0,7,0.12019986380867834,False,True,0.24039972761735667
+all_recorded_changing_composition,Airport_C,식음료업,3.0,0.8,29,29,0,0,0,21,0.12019986380867834,False,True,0.36059959142603504
+all_recorded_changing_composition,Airport_C,식음료업,2.0,0.5,29,29,0,0,0,22,0.12019986380867834,False,True,0.24039972761735667
+all_recorded_changing_composition,Airport_C,식음료업,3.0,0.5,29,29,0,0,0,27,0.12019986380867834,False,True,0.36059959142603504
+all_recorded_changing_composition,Airport_C,판매업,1.5,0.8,29,29,0,0,0,2,0.10148358455131413,False,True,0.1522253768269712
+all_recorded_changing_composition,Airport_C,판매업,2.0,0.8,29,29,0,0,0,2,0.10148358455131413,False,True,0.20296716910262827
+all_recorded_changing_composition,Airport_C,판매업,3.0,0.8,29,29,0,0,0,11,0.10148358455131413,False,True,0.3044507536539424
+all_recorded_changing_composition,Airport_C,판매업,2.0,0.5,29,29,0,0,0,12,0.10148358455131413,False,True,0.20296716910262827
+all_recorded_changing_composition,Airport_C,판매업,3.0,0.5,29,29,0,0,0,23,0.10148358455131413,False,True,0.3044507536539424
+all_recorded_changing_composition,All airports,면세점업,1.5,0.8,29,29,0,0,0,20,0.24507705196330132,False,True,0.367615577944952
+all_recorded_changing_composition,All airports,면세점업,2.0,0.8,29,29,0,0,0,24,0.24507705196330132,False,True,0.49015410392660264
+all_recorded_changing_composition,All airports,면세점업,3.0,0.8,29,29,0,0,0,28,0.24507705196330132,False,True,0.735231155889904
+all_recorded_changing_composition,All airports,면세점업,2.0,0.5,29,29,0,0,0,28,0.24507705196330132,False,True,0.49015410392660264
+all_recorded_changing_composition,All airports,면세점업,3.0,0.5,29,29,0,0,0,29,0.24507705196330132,True,True,0.735231155889904
+all_recorded_changing_composition,All airports,식음료업,1.5,0.8,29,29,0,0,0,22,0.2754249183364622,False,True,0.4131373775046933
+all_recorded_changing_composition,All airports,식음료업,2.0,0.8,29,29,0,0,0,26,0.2754249183364622,False,True,0.5508498366729244
+all_recorded_changing_composition,All airports,식음료업,3.0,0.8,29,29,0,0,0,29,0.2754249183364622,True,True,0.8262747550093866
+all_recorded_changing_composition,All airports,식음료업,2.0,0.5,29,29,0,0,0,29,0.2754249183364622,True,True,0.5508498366729244
+all_recorded_changing_composition,All airports,식음료업,3.0,0.5,29,29,0,0,0,29,0.2754249183364622,True,True,0.8262747550093866
+all_recorded_changing_composition,All airports,판매업,1.5,0.8,29,29,0,0,0,25,0.3138725455624388,False,True,0.47080881834365823
+all_recorded_changing_composition,All airports,판매업,2.0,0.8,29,29,0,0,0,26,0.3138725455624388,False,True,0.6277450911248776
+all_recorded_changing_composition,All airports,판매업,3.0,0.8,29,29,0,0,0,29,0.3138725455624388,True,True,0.9416176366873165
+all_recorded_changing_composition,All airports,판매업,2.0,0.5,29,29,0,0,0,29,0.3138725455624388,True,True,0.6277450911248776
+all_recorded_changing_composition,All airports,판매업,3.0,0.5,29,29,0,0,0,29,0.3138725455624388,True,True,0.9416176366873165
+pairwise_common_ID_same_calendar_month,Airport_A,면세점업,1.5,0.8,20,17,0,3,9,1,3.2028538948313914e-05,False,False,4.804280842247087e-05
+pairwise_common_ID_same_calendar_month,Airport_A,면세점업,2.0,0.8,20,17,0,3,9,2,3.2028538948313914e-05,False,False,6.405707789662783e-05
+pairwise_common_ID_same_calendar_month,Airport_A,면세점업,3.0,0.8,20,17,0,3,9,2,3.2028538948313914e-05,False,False,9.608561684494174e-05
+pairwise_common_ID_same_calendar_month,Airport_A,면세점업,2.0,0.5,20,17,0,3,9,2,3.2028538948313914e-05,False,False,6.405707789662783e-05
+pairwise_common_ID_same_calendar_month,Airport_A,면세점업,3.0,0.5,20,17,0,3,9,2,3.2028538948313914e-05,False,False,9.608561684494174e-05
+pairwise_common_ID_same_calendar_month,Airport_A,식음료업,1.5,0.8,29,29,0,0,0,25,0.3892430715681725,False,True,0.5838646073522588
+pairwise_common_ID_same_calendar_month,Airport_A,식음료업,2.0,0.8,29,29,0,0,0,27,0.3892430715681725,False,True,0.778486143136345
+pairwise_common_ID_same_calendar_month,Airport_A,식음료업,3.0,0.8,29,29,0,0,0,29,0.3892430715681725,True,True,1.0
+pairwise_common_ID_same_calendar_month,Airport_A,식음료업,2.0,0.5,29,29,0,0,0,29,0.3892430715681725,True,True,0.778486143136345
+pairwise_common_ID_same_calendar_month,Airport_A,식음료업,3.0,0.5,29,29,0,0,0,29,0.3892430715681725,True,True,1.0
+pairwise_common_ID_same_calendar_month,Airport_A,판매업,1.5,0.8,29,29,0,0,0,27,0.4812525992215389,False,True,0.7218788988323084
+pairwise_common_ID_same_calendar_month,Airport_A,판매업,2.0,0.8,29,29,0,0,0,29,0.4812525992215389,True,True,0.9625051984430778
+pairwise_common_ID_same_calendar_month,Airport_A,판매업,3.0,0.8,29,29,0,0,0,29,0.4812525992215389,True,True,1.0
+pairwise_common_ID_same_calendar_month,Airport_A,판매업,2.0,0.5,29,29,0,0,0,29,0.4812525992215389,True,True,0.9625051984430778
+pairwise_common_ID_same_calendar_month,Airport_A,판매업,3.0,0.5,29,29,0,0,0,29,0.4812525992215389,True,True,1.0
+pairwise_common_ID_same_calendar_month,Airport_B,면세점업,1.5,0.8,6,5,1,0,23,2,0.025082377408884835,False,False,0.037623566113327254
+pairwise_common_ID_same_calendar_month,Airport_B,면세점업,2.0,0.8,6,5,1,0,23,2,0.025082377408884835,False,False,0.05016475481776967
+pairwise_common_ID_same_calendar_month,Airport_B,면세점업,3.0,0.8,6,5,1,0,23,2,0.025082377408884835,False,False,0.07524713222665451
+pairwise_common_ID_same_calendar_month,Airport_B,면세점업,2.0,0.5,6,5,1,0,23,2,0.025082377408884835,False,False,0.05016475481776967
+pairwise_common_ID_same_calendar_month,Airport_B,면세점업,3.0,0.5,6,5,1,0,23,3,0.025082377408884835,False,False,0.07524713222665451
+pairwise_common_ID_same_calendar_month,Airport_B,식음료업,1.5,0.8,29,29,0,0,0,21,0.29302239380854417,False,True,0.4395335907128163
+pairwise_common_ID_same_calendar_month,Airport_B,식음료업,2.0,0.8,29,29,0,0,0,26,0.29302239380854417,False,True,0.5860447876170883
+pairwise_common_ID_same_calendar_month,Airport_B,식음료업,3.0,0.8,29,29,0,0,0,29,0.29302239380854417,True,True,0.8790671814256326
+pairwise_common_ID_same_calendar_month,Airport_B,식음료업,2.0,0.5,29,29,0,0,0,29,0.29302239380854417,True,True,0.5860447876170883
+pairwise_common_ID_same_calendar_month,Airport_B,식음료업,3.0,0.5,29,29,0,0,0,29,0.29302239380854417,True,True,0.8790671814256326
+pairwise_common_ID_same_calendar_month,Airport_B,판매업,1.5,0.8,29,29,0,0,0,22,0.2704204789900343,False,True,0.40563071848505144
+pairwise_common_ID_same_calendar_month,Airport_B,판매업,2.0,0.8,29,29,0,0,0,27,0.2704204789900343,False,True,0.5408409579800686
+pairwise_common_ID_same_calendar_month,Airport_B,판매업,3.0,0.8,29,29,0,0,0,29,0.2704204789900343,True,True,0.8112614369701029
+pairwise_common_ID_same_calendar_month,Airport_B,판매업,2.0,0.5,29,29,0,0,0,29,0.2704204789900343,True,True,0.5408409579800686
+pairwise_common_ID_same_calendar_month,Airport_B,판매업,3.0,0.5,29,29,0,0,0,29,0.2704204789900343,True,True,0.8112614369701029
+pairwise_common_ID_same_calendar_month,Airport_C,면세점업,1.5,0.8,27,22,2,3,2,1,0.0012024820613729143,False,False,0.0018037230920593715
+pairwise_common_ID_same_calendar_month,Airport_C,면세점업,2.0,0.8,27,22,2,3,2,1,0.0012024820613729143,False,False,0.0024049641227458286
+pairwise_common_ID_same_calendar_month,Airport_C,면세점업,3.0,0.8,27,22,2,3,2,2,0.0012024820613729143,False,False,0.003607446184118743
+pairwise_common_ID_same_calendar_month,Airport_C,면세점업,2.0,0.5,27,22,2,3,2,2,0.0012024820613729143,False,False,0.0024049641227458286
+pairwise_common_ID_same_calendar_month,Airport_C,면세점업,3.0,0.5,27,22,2,3,2,2,0.0012024820613729143,False,False,0.003607446184118743
+pairwise_common_ID_same_calendar_month,Airport_C,식음료업,1.5,0.8,28,28,0,0,1,13,0.013751432713493937,False,False,0.020627149070240904
+pairwise_common_ID_same_calendar_month,Airport_C,식음료업,2.0,0.8,28,28,0,0,1,19,0.013751432713493937,False,False,0.027502865426987873
+pairwise_common_ID_same_calendar_month,Airport_C,식음료업,3.0,0.8,28,28,0,0,1,23,0.013751432713493937,False,False,0.04125429814048181
+pairwise_common_ID_same_calendar_month,Airport_C,식음료업,2.0,0.5,28,28,0,0,1,23,0.013751432713493937,False,False,0.027502865426987873
+pairwise_common_ID_same_calendar_month,Airport_C,식음료업,3.0,0.5,28,28,0,0,1,24,0.013751432713493937,False,False,0.04125429814048181
+pairwise_common_ID_same_calendar_month,Airport_C,판매업,1.5,0.8,16,16,0,0,13,15,0.4522957880512264,False,False,0.6784436820768396
+pairwise_common_ID_same_calendar_month,Airport_C,판매업,2.0,0.8,16,16,0,0,13,16,0.4522957880512264,True,False,0.9045915761024528
+pairwise_common_ID_same_calendar_month,Airport_C,판매업,3.0,0.8,16,16,0,0,13,16,0.4522957880512264,True,False,1.0
+pairwise_common_ID_same_calendar_month,Airport_C,판매업,2.0,0.5,16,16,0,0,13,16,0.4522957880512264,True,False,0.9045915761024528
+pairwise_common_ID_same_calendar_month,Airport_C,판매업,3.0,0.5,16,16,0,0,13,16,0.4522957880512264,True,False,1.0
+pairwise_common_ID_same_calendar_month,All airports,면세점업,1.5,0.8,28,23,2,3,1,2,0.0009348643810626032,False,False,0.001402296571593905
+pairwise_common_ID_same_calendar_month,All airports,면세점업,2.0,0.8,28,23,2,3,1,2,0.0009348643810626032,False,False,0.0018697287621252064
+pairwise_common_ID_same_calendar_month,All airports,면세점업,3.0,0.8,28,23,2,3,1,3,0.0009348643810626032,False,False,0.00280459314318781
+pairwise_common_ID_same_calendar_month,All airports,면세점업,2.0,0.5,28,23,2,3,1,3,0.0009348643810626032,False,False,0.0018697287621252064
+pairwise_common_ID_same_calendar_month,All airports,면세점업,3.0,0.5,28,23,2,3,1,3,0.0009348643810626032,False,False,0.00280459314318781
+pairwise_common_ID_same_calendar_month,All airports,식음료업,1.5,0.8,29,29,0,0,0,24,0.3269744206516938,False,True,0.4904616309775407
+pairwise_common_ID_same_calendar_month,All airports,식음료업,2.0,0.8,29,29,0,0,0,26,0.3269744206516938,False,True,0.6539488413033876
+pairwise_common_ID_same_calendar_month,All airports,식음료업,3.0,0.8,29,29,0,0,0,29,0.3269744206516938,True,True,0.9809232619550814
+pairwise_common_ID_same_calendar_month,All airports,식음료업,2.0,0.5,29,29,0,0,0,29,0.3269744206516938,True,True,0.6539488413033876
+pairwise_common_ID_same_calendar_month,All airports,식음료업,3.0,0.5,29,29,0,0,0,29,0.3269744206516938,True,True,0.9809232619550814
+pairwise_common_ID_same_calendar_month,All airports,판매업,1.5,0.8,29,29,0,0,0,25,0.3210834890845317,False,True,0.48162523362679754
+pairwise_common_ID_same_calendar_month,All airports,판매업,2.0,0.8,29,29,0,0,0,28,0.3210834890845317,False,True,0.6421669781690634
+pairwise_common_ID_same_calendar_month,All airports,판매업,3.0,0.8,29,29,0,0,0,29,0.3210834890845317,True,True,0.9632504672535951
+pairwise_common_ID_same_calendar_month,All airports,판매업,2.0,0.5,29,29,0,0,0,29,0.3210834890845317,True,True,0.6421669781690634
+pairwise_common_ID_same_calendar_month,All airports,판매업,3.0,0.5,29,29,0,0,0,29,0.3210834890845317,True,True,0.9632504672535951

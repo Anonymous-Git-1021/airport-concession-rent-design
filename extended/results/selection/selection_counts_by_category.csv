@@ -1,0 +1,4 @@
+﻿industry,retained,baseline_only_positive,post_only_positive,no_positive,total_ids,excluded_ids,retention_pct_all_ids,baseline_positive_ids,retention_pct_baseline_ids
+면세점업,7,6,5,0,18,11,38.888888888888886,13,53.84615384615385
+식음료업,82,39,43,4,168,86,48.80952380952381,121,67.76859504132231
+판매업,24,19,16,3,62,38,38.70967741935484,43,55.81395348837209

@@ -1,0 +1,436 @@
+﻿estimator,category,ym,x
+"log FE, matched (main)",Duty-free,2020-01,0.4756361381312715
+"log FE, matched (main)",Duty-free,2020-02,0.23168021146672227
+"log FE, matched (main)",Duty-free,2020-03,0.03405628989774999
+"log FE, matched (main)",Duty-free,2020-04,0.015052012548741108
+"log FE, matched (main)",Duty-free,2020-05,0.027343588063159317
+"log FE, matched (main)",Duty-free,2020-06,0.038294723824949216
+"log FE, matched (main)",Duty-free,2020-07,0.023936503681665878
+"log FE, matched (main)",Duty-free,2020-08,0.039840408592731726
+"log FE, matched (main)",Duty-free,2020-09,0.026448555103757408
+"log FE, matched (main)",Duty-free,2020-10,0.00402876986049895
+"log FE, matched (main)",Duty-free,2020-11,0.008518334891472782
+"log FE, matched (main)",Duty-free,2020-12,0.004534937883155805
+"log FE, matched (main)",Duty-free,2021-01,0.005393779159990278
+"log FE, matched (main)",Duty-free,2021-02,0.006098319131607264
+"log FE, matched (main)",Duty-free,2021-03,0.007610899075506634
+"log FE, matched (main)",Duty-free,2021-04,0.004726551449257894
+"log FE, matched (main)",Duty-free,2021-05,0.014574599300337549
+"log FE, matched (main)",Duty-free,2021-06,0.007672327707440325
+"log FE, matched (main)",Duty-free,2021-07,0.005694346977069781
+"log FE, matched (main)",Duty-free,2021-08,0.0064477988976488505
+"log FE, matched (main)",Duty-free,2021-09,0.0058443252666396505
+"log FE, matched (main)",Duty-free,2021-10,0.0030366924212725612
+"log FE, matched (main)",Duty-free,2021-11,0.003372121279179341
+"log FE, matched (main)",Duty-free,2021-12,0.0035621504919948316
+"log FE, matched (main)",Duty-free,2022-01,0.004176036266896039
+"log FE, matched (main)",Duty-free,2022-02,0.004497717487866718
+"log FE, matched (main)",Duty-free,2022-03,0.0036097916253128295
+"log FE, matched (main)",Duty-free,2022-04,0.0033501833500266566
+"log FE, matched (main)",Duty-free,2022-05,0.004322596504347675
+"log FE, matched (main)",F&B,2020-01,0.9846262414261163
+"log FE, matched (main)",F&B,2020-02,0.6215292477604508
+"log FE, matched (main)",F&B,2020-03,0.2890126032601093
+"log FE, matched (main)",F&B,2020-04,0.2725129476268861
+"log FE, matched (main)",F&B,2020-05,0.586272397997243
+"log FE, matched (main)",F&B,2020-06,0.8331754813101059
+"log FE, matched (main)",F&B,2020-07,0.5605288760264435
+"log FE, matched (main)",F&B,2020-08,0.8533712523150756
+"log FE, matched (main)",F&B,2020-09,0.5246520023981773
+"log FE, matched (main)",F&B,2020-10,0.6154899322352418
+"log FE, matched (main)",F&B,2020-11,0.8486093222258082
+"log FE, matched (main)",F&B,2020-12,0.3067546684960697
+"log FE, matched (main)",F&B,2021-01,0.35972582436579637
+"log FE, matched (main)",F&B,2021-02,0.7561955141373069
+"log FE, matched (main)",F&B,2021-03,0.9691481740825802
+"log FE, matched (main)",F&B,2021-04,0.6137448766485696
+"log FE, matched (main)",F&B,2021-05,1.0088022259245468
+"log FE, matched (main)",F&B,2021-06,0.7647405477177053
+"log FE, matched (main)",F&B,2021-07,0.5585372416298511
+"log FE, matched (main)",F&B,2021-08,0.7502874377767574
+"log FE, matched (main)",F&B,2021-09,0.5917731999463667
+"log FE, matched (main)",F&B,2021-10,0.6922259937573981
+"log FE, matched (main)",F&B,2021-11,0.6910913918348488
+"log FE, matched (main)",F&B,2021-12,0.5195273609539018
+"log FE, matched (main)",F&B,2022-01,0.8920400198042049
+"log FE, matched (main)",F&B,2022-02,0.7682703861577053
+"log FE, matched (main)",F&B,2022-03,0.6903963492818683
+"log FE, matched (main)",F&B,2022-04,0.659000218381928
+"log FE, matched (main)",F&B,2022-05,1.0017257649141376
+"log FE, matched (main)",Retail,2020-01,1.2490809675575967
+"log FE, matched (main)",Retail,2020-02,0.8177034986713415
+"log FE, matched (main)",Retail,2020-03,0.471632623901302
+"log FE, matched (main)",Retail,2020-04,0.2001817241888488
+"log FE, matched (main)",Retail,2020-05,0.6407861388301518
+"log FE, matched (main)",Retail,2020-06,0.895111079773082
+"log FE, matched (main)",Retail,2020-07,0.6519841887499759
+"log FE, matched (main)",Retail,2020-08,0.9339193540869597
+"log FE, matched (main)",Retail,2020-09,0.5507564365589678
+"log FE, matched (main)",Retail,2020-10,0.7938164466718662
+"log FE, matched (main)",Retail,2020-11,0.9941104753044356
+"log FE, matched (main)",Retail,2020-12,0.489972075565762
+"log FE, matched (main)",Retail,2021-01,0.507718097159879
+"log FE, matched (main)",Retail,2021-02,0.8604795581593272
+"log FE, matched (main)",Retail,2021-03,1.0980689097504033
+"log FE, matched (main)",Retail,2021-04,0.7386766084797077
+"log FE, matched (main)",Retail,2021-05,0.6498958023963332
+"log FE, matched (main)",Retail,2021-06,0.954045602415792
+"log FE, matched (main)",Retail,2021-07,0.7235276383802871
+"log FE, matched (main)",Retail,2021-08,1.0143476869047516
+"log FE, matched (main)",Retail,2021-09,0.8204366545475892
+"log FE, matched (main)",Retail,2021-10,0.9279080969518687
+"log FE, matched (main)",Retail,2021-11,1.2168372859837082
+"log FE, matched (main)",Retail,2021-12,0.7914101493119374
+"log FE, matched (main)",Retail,2022-01,1.1454179657074492
+"log FE, matched (main)",Retail,2022-02,1.0118921673648986
+"log FE, matched (main)",Retail,2022-03,0.9088876689788515
+"log FE, matched (main)",Retail,2022-04,0.8346255968185246
+"log FE, matched (main)",Retail,2022-05,1.271426456388717
+"PPML, matched",Duty-free,2020-01,0.38648502522501743
+"PPML, matched",Duty-free,2020-02,0.20606201644236274
+"PPML, matched",Duty-free,2020-03,0.13976133144087174
+"PPML, matched",Duty-free,2020-04,0.14083230922444578
+"PPML, matched",Duty-free,2020-05,0.25993402157899254
+"PPML, matched",Duty-free,2020-06,0.3685046255484879
+"PPML, matched",Duty-free,2020-07,0.2406115183578044
+"PPML, matched",Duty-free,2020-08,0.41155828834852703
+"PPML, matched",Duty-free,2020-09,0.2639850663296241
+"PPML, matched",Duty-free,2020-10,0.320055009507864
+"PPML, matched",Duty-free,2020-11,0.48845308302140833
+"PPML, matched",Duty-free,2020-12,0.4422487657760546
+"PPML, matched",Duty-free,2021-01,0.1714807430657662
+"PPML, matched",Duty-free,2021-02,0.3199347040103351
+"PPML, matched",Duty-free,2021-03,0.46249750870425116
+"PPML, matched",Duty-free,2021-04,0.33537302127769136
+"PPML, matched",Duty-free,2021-05,0.447002736468982
+"PPML, matched",Duty-free,2021-06,0.32418957080320615
+"PPML, matched",Duty-free,2021-07,0.1624854269509469
+"PPML, matched",Duty-free,2021-08,0.34053227991655227
+"PPML, matched",Duty-free,2021-09,0.22889994646295084
+"PPML, matched",Duty-free,2021-10,0.009544787830565503
+"PPML, matched",Duty-free,2021-11,0.013868013647074172
+"PPML, matched",Duty-free,2021-12,0.021410528368318835
+"PPML, matched",Duty-free,2022-01,0.01546388327154106
+"PPML, matched",Duty-free,2022-02,0.011012958152822598
+"PPML, matched",Duty-free,2022-03,0.008598981313782523
+"PPML, matched",Duty-free,2022-04,0.00885948510841459
+"PPML, matched",Duty-free,2022-05,0.011818773833344889
+"PPML, matched",F&B,2020-01,0.8826771362399712
+"PPML, matched",F&B,2020-02,0.5019695580278086
+"PPML, matched",F&B,2020-03,0.3433547251033325
+"PPML, matched",F&B,2020-04,0.31180999209522997
+"PPML, matched",F&B,2020-05,0.5657259282841263
+"PPML, matched",F&B,2020-06,0.823306569658218
+"PPML, matched",F&B,2020-07,0.6225481683020159
+"PPML, matched",F&B,2020-08,0.946661287147572
+"PPML, matched",F&B,2020-09,0.5533964581204769
+"PPML, matched",F&B,2020-10,0.6685878186582952
+"PPML, matched",F&B,2020-11,0.9276128136323858
+"PPML, matched",F&B,2020-12,0.7720361701496343
+"PPML, matched",F&B,2021-01,0.38960201240222014
+"PPML, matched",F&B,2021-02,0.6962733126972174
+"PPML, matched",F&B,2021-03,0.9303874678746734
+"PPML, matched",F&B,2021-04,0.6715880623344254
+"PPML, matched",F&B,2021-05,1.088400615207576
+"PPML, matched",F&B,2021-06,0.846954006582081
+"PPML, matched",F&B,2021-07,0.6244872851601462
+"PPML, matched",F&B,2021-08,0.8751385362307732
+"PPML, matched",F&B,2021-09,0.6640281535676746
+"PPML, matched",F&B,2021-10,0.769352166637493
+"PPML, matched",F&B,2021-11,1.0359640813893098
+"PPML, matched",F&B,2021-12,1.518541018508967
+"PPML, matched",F&B,2022-01,1.0233590061578137
+"PPML, matched",F&B,2022-02,0.7909208078596394
+"PPML, matched",F&B,2022-03,0.7284741092002339
+"PPML, matched",F&B,2022-04,0.7050543232716365
+"PPML, matched",F&B,2022-05,1.075474737558319
+"PPML, matched",Retail,2020-01,0.8694820321553399
+"PPML, matched",Retail,2020-02,0.48455401269816817
+"PPML, matched",Retail,2020-03,0.36699589644314407
+"PPML, matched",Retail,2020-04,0.28541640425062
+"PPML, matched",Retail,2020-05,0.5940373712985157
+"PPML, matched",Retail,2020-06,0.9058267765314088
+"PPML, matched",Retail,2020-07,0.7252783036573124
+"PPML, matched",Retail,2020-08,1.2641648223781194
+"PPML, matched",Retail,2020-09,0.5034141455384058
+"PPML, matched",Retail,2020-10,0.8383477811703988
+"PPML, matched",Retail,2020-11,1.1883650782657953
+"PPML, matched",Retail,2020-12,0.9954962130087565
+"PPML, matched",Retail,2021-01,0.43088962696433775
+"PPML, matched",Retail,2021-02,0.7877843438092402
+"PPML, matched",Retail,2021-03,1.1650521637299724
+"PPML, matched",Retail,2021-04,0.9482774829527414
+"PPML, matched",Retail,2021-05,1.5025041629305849
+"PPML, matched",Retail,2021-06,1.450399100072624
+"PPML, matched",Retail,2021-07,1.0579331200629283
+"PPML, matched",Retail,2021-08,1.3837669737278477
+"PPML, matched",Retail,2021-09,0.9351724712477617
+"PPML, matched",Retail,2021-10,1.1777510861629186
+"PPML, matched",Retail,2021-11,1.571895359024986
+"PPML, matched",Retail,2021-12,2.130262157312819
+"PPML, matched",Retail,2022-01,1.3927803226338862
+"PPML, matched",Retail,2022-02,1.1348224878799429
+"PPML, matched",Retail,2022-03,0.9457384295844862
+"PPML, matched",Retail,2022-04,1.0456583279535507
+"PPML, matched",Retail,2022-05,1.6461746392193501
+"PPML, POS sample",Duty-free,2020-01,0.3798818990326841
+"PPML, POS sample",Duty-free,2020-02,0.20266723604285092
+"PPML, POS sample",Duty-free,2020-03,0.13763330349905398
+"PPML, POS sample",Duty-free,2020-04,0.13801003964886738
+"PPML, POS sample",Duty-free,2020-05,0.2546335059312489
+"PPML, POS sample",Duty-free,2020-06,0.3610845801811463
+"PPML, POS sample",Duty-free,2020-07,0.23551905855796212
+"PPML, POS sample",Duty-free,2020-08,0.40217740912484184
+"PPML, POS sample",Duty-free,2020-09,0.2584764169683204
+"PPML, POS sample",Duty-free,2020-10,0.31429891523795217
+"PPML, POS sample",Duty-free,2020-11,0.4793825108632443
+"PPML, POS sample",Duty-free,2020-12,0.4376575917718549
+"PPML, POS sample",Duty-free,2021-01,0.16817914141914406
+"PPML, POS sample",Duty-free,2021-02,0.3139697419826817
+"PPML, POS sample",Duty-free,2021-03,0.45445066960849884
+"PPML, POS sample",Duty-free,2021-04,0.3157024570322402
+"PPML, POS sample",Duty-free,2021-05,0.4392086521356067
+"PPML, POS sample",Duty-free,2021-06,0.3186202102823305
+"PPML, POS sample",Duty-free,2021-07,0.15952631757430136
+"PPML, POS sample",Duty-free,2021-08,0.33377429491195953
+"PPML, POS sample",Duty-free,2021-09,0.22479960192183635
+"PPML, POS sample",Duty-free,2021-10,0.00938574769502213
+"PPML, POS sample",Duty-free,2021-11,0.013628809921311555
+"PPML, POS sample",Duty-free,2021-12,0.021216784498053417
+"PPML, POS sample",Duty-free,2022-01,0.0151581087450816
+"PPML, POS sample",Duty-free,2022-02,0.010801899067180662
+"PPML, POS sample",Duty-free,2022-03,0.008444890768501578
+"PPML, POS sample",Duty-free,2022-04,0.008691815156781363
+"PPML, POS sample",Duty-free,2022-05,0.01159093485165362
+"PPML, POS sample",F&B,2020-01,0.8779473610280024
+"PPML, POS sample",F&B,2020-02,0.5010630386607708
+"PPML, POS sample",F&B,2020-03,0.34638689446606136
+"PPML, POS sample",F&B,2020-04,0.3067536280000932
+"PPML, POS sample",F&B,2020-05,0.5392850117765629
+"PPML, POS sample",F&B,2020-06,0.7780191246762155
+"PPML, POS sample",F&B,2020-07,0.5979094251220828
+"PPML, POS sample",F&B,2020-08,0.9317048595114845
+"PPML, POS sample",F&B,2020-09,0.5456181432944198
+"PPML, POS sample",F&B,2020-10,0.6610853891959795
+"PPML, POS sample",F&B,2020-11,0.9152563161007524
+"PPML, POS sample",F&B,2020-12,0.7754619000865057
+"PPML, POS sample",F&B,2021-01,0.3877945392794908
+"PPML, POS sample",F&B,2021-02,0.6914493158841758
+"PPML, POS sample",F&B,2021-03,0.9250787124340993
+"PPML, POS sample",F&B,2021-04,0.6670662983163951
+"PPML, POS sample",F&B,2021-05,1.0806843292045873
+"PPML, POS sample",F&B,2021-06,0.8411694231854279
+"PPML, POS sample",F&B,2021-07,0.6195707336128334
+"PPML, POS sample",F&B,2021-08,0.8668037459907039
+"PPML, POS sample",F&B,2021-09,0.6590004483225929
+"PPML, POS sample",F&B,2021-10,0.7644993982531613
+"PPML, POS sample",F&B,2021-11,1.0292678999897635
+"PPML, POS sample",F&B,2021-12,1.5210058948561156
+"PPML, POS sample",F&B,2022-01,1.0156243207661706
+"PPML, POS sample",F&B,2022-02,0.7854304746355566
+"PPML, POS sample",F&B,2022-03,0.724328137896606
+"PPML, POS sample",F&B,2022-04,0.7003236350617327
+"PPML, POS sample",F&B,2022-05,1.0678751010198675
+"PPML, POS sample",Retail,2020-01,0.8696994622717723
+"PPML, POS sample",Retail,2020-02,0.4858931447593716
+"PPML, POS sample",Retail,2020-03,0.3708841955904642
+"PPML, POS sample",Retail,2020-04,0.28046028373530096
+"PPML, POS sample",Retail,2020-05,0.5945510969786579
+"PPML, POS sample",Retail,2020-06,0.9070382705197105
+"PPML, POS sample",Retail,2020-07,0.7248012476105539
+"PPML, POS sample",Retail,2020-08,1.2606245481335578
+"PPML, POS sample",Retail,2020-09,0.5059142415964638
+"PPML, POS sample",Retail,2020-10,0.8373672381634514
+"PPML, POS sample",Retail,2020-11,1.18375977660866
+"PPML, POS sample",Retail,2020-12,1.0045839468191133
+"PPML, POS sample",Retail,2021-01,0.40946673880487333
+"PPML, POS sample",Retail,2021-02,0.7867178677355791
+"PPML, POS sample",Retail,2021-03,1.1632012784150596
+"PPML, POS sample",Retail,2021-04,0.9426712893488369
+"PPML, POS sample",Retail,2021-05,1.466468229521529
+"PPML, POS sample",Retail,2021-06,1.4461693406353604
+"PPML, POS sample",Retail,2021-07,1.0537400478229892
+"PPML, POS sample",Retail,2021-08,1.3759888356707397
+"PPML, POS sample",Retail,2021-09,0.9317489429482069
+"PPML, POS sample",Retail,2021-10,1.174933963207437
+"PPML, POS sample",Retail,2021-11,1.5672008332722254
+"PPML, POS sample",Retail,2021-12,2.1419769305667726
+"PPML, POS sample",Retail,2022-01,1.3878844072250776
+"PPML, POS sample",Retail,2022-02,1.1315357448652223
+"PPML, POS sample",Retail,2022-03,0.9441962833012517
+"PPML, POS sample",Retail,2022-04,1.0428840337496301
+"PPML, POS sample",Retail,2022-05,1.641217609476699
+"PPML, all IDs (negatives set to 0)",Duty-free,2020-01,0.3923371045679473
+"PPML, all IDs (negatives set to 0)",Duty-free,2020-02,0.2264070171866826
+"PPML, all IDs (negatives set to 0)",Duty-free,2020-03,0.14876724779618286
+"PPML, all IDs (negatives set to 0)",Duty-free,2020-04,0.13563205794088332
+"PPML, all IDs (negatives set to 0)",Duty-free,2020-05,0.26487202602920656
+"PPML, all IDs (negatives set to 0)",Duty-free,2020-06,0.35840899001986326
+"PPML, all IDs (negatives set to 0)",Duty-free,2020-07,0.2299603779981507
+"PPML, all IDs (negatives set to 0)",Duty-free,2020-08,0.3787385239900249
+"PPML, all IDs (negatives set to 0)",Duty-free,2020-09,0.26778375078489003
+"PPML, all IDs (negatives set to 0)",Duty-free,2020-10,0.3152323542795216
+"PPML, all IDs (negatives set to 0)",Duty-free,2020-11,0.5048921201694583
+"PPML, all IDs (negatives set to 0)",Duty-free,2020-12,0.33506492569761026
+"PPML, all IDs (negatives set to 0)",Duty-free,2021-01,0.17413083487163958
+"PPML, all IDs (negatives set to 0)",Duty-free,2021-02,0.35160206789782483
+"PPML, all IDs (negatives set to 0)",Duty-free,2021-03,0.4924034287062234
+"PPML, all IDs (negatives set to 0)",Duty-free,2021-04,0.33164547510093045
+"PPML, all IDs (negatives set to 0)",Duty-free,2021-05,0.45589753757090945
+"PPML, all IDs (negatives set to 0)",Duty-free,2021-06,0.3382747134748015
+"PPML, all IDs (negatives set to 0)",Duty-free,2021-07,0.17425145631374944
+"PPML, all IDs (negatives set to 0)",Duty-free,2021-08,0.3514317502639335
+"PPML, all IDs (negatives set to 0)",Duty-free,2021-09,0.027772013737079146
+"PPML, all IDs (negatives set to 0)",Duty-free,2021-10,0.03716909134004892
+"PPML, all IDs (negatives set to 0)",Duty-free,2021-11,0.05510361243647009
+"PPML, all IDs (negatives set to 0)",Duty-free,2021-12,0.054824362654771336
+"PPML, all IDs (negatives set to 0)",Duty-free,2022-01,0.047053337039076486
+"PPML, all IDs (negatives set to 0)",Duty-free,2022-02,0.03860379016075537
+"PPML, all IDs (negatives set to 0)",Duty-free,2022-03,0.03577002653069908
+"PPML, all IDs (negatives set to 0)",Duty-free,2022-04,0.03466326768632084
+"PPML, all IDs (negatives set to 0)",Duty-free,2022-05,0.04497338377749512
+"PPML, all IDs (negatives set to 0)",F&B,2020-01,0.8698716406980501
+"PPML, all IDs (negatives set to 0)",F&B,2020-02,0.5272622047159906
+"PPML, all IDs (negatives set to 0)",F&B,2020-03,0.36011810988751125
+"PPML, all IDs (negatives set to 0)",F&B,2020-04,0.3080816718152642
+"PPML, all IDs (negatives set to 0)",F&B,2020-05,0.5372324396266155
+"PPML, all IDs (negatives set to 0)",F&B,2020-06,0.7894865233810806
+"PPML, all IDs (negatives set to 0)",F&B,2020-07,0.557266385652179
+"PPML, all IDs (negatives set to 0)",F&B,2020-08,0.9437064614720235
+"PPML, all IDs (negatives set to 0)",F&B,2020-09,0.5550033843358143
+"PPML, all IDs (negatives set to 0)",F&B,2020-10,0.6011462641399856
+"PPML, all IDs (negatives set to 0)",F&B,2020-11,0.8608644002010972
+"PPML, all IDs (negatives set to 0)",F&B,2020-12,0.5660465256362397
+"PPML, all IDs (negatives set to 0)",F&B,2021-01,0.36604186448030607
+"PPML, all IDs (negatives set to 0)",F&B,2021-02,0.6779797534107092
+"PPML, all IDs (negatives set to 0)",F&B,2021-03,0.8865306657120173
+"PPML, all IDs (negatives set to 0)",F&B,2021-04,0.6348572115860831
+"PPML, all IDs (negatives set to 0)",F&B,2021-05,1.0655704810137763
+"PPML, all IDs (negatives set to 0)",F&B,2021-06,0.8540775120595191
+"PPML, all IDs (negatives set to 0)",F&B,2021-07,0.6645409970147211
+"PPML, all IDs (negatives set to 0)",F&B,2021-08,0.9397373342611338
+"PPML, all IDs (negatives set to 0)",F&B,2021-09,0.7524852473338727
+"PPML, all IDs (negatives set to 0)",F&B,2021-10,0.8288452777385773
+"PPML, all IDs (negatives set to 0)",F&B,2021-11,1.160343910063358
+"PPML, all IDs (negatives set to 0)",F&B,2021-12,1.2329314710480346
+"PPML, all IDs (negatives set to 0)",F&B,2022-01,1.042610475689245
+"PPML, all IDs (negatives set to 0)",F&B,2022-02,0.9184034273836591
+"PPML, all IDs (negatives set to 0)",F&B,2022-03,0.8273088382899844
+"PPML, all IDs (negatives set to 0)",F&B,2022-04,0.7496571936348898
+"PPML, all IDs (negatives set to 0)",F&B,2022-05,1.073456852668189
+"PPML, all IDs (negatives set to 0)",Retail,2020-01,0.8696579995727475
+"PPML, all IDs (negatives set to 0)",Retail,2020-02,0.5090670582615282
+"PPML, all IDs (negatives set to 0)",Retail,2020-03,0.400032107687042
+"PPML, all IDs (negatives set to 0)",Retail,2020-04,0.29455304419252226
+"PPML, all IDs (negatives set to 0)",Retail,2020-05,0.6041611934993346
+"PPML, all IDs (negatives set to 0)",Retail,2020-06,0.9298705524086935
+"PPML, all IDs (negatives set to 0)",Retail,2020-07,0.7659753008045361
+"PPML, all IDs (negatives set to 0)",Retail,2020-08,1.2833516084647254
+"PPML, all IDs (negatives set to 0)",Retail,2020-09,0.5725345738882391
+"PPML, all IDs (negatives set to 0)",Retail,2020-10,0.8737533096963088
+"PPML, all IDs (negatives set to 0)",Retail,2020-11,1.2234312456734788
+"PPML, all IDs (negatives set to 0)",Retail,2020-12,0.7053630747557592
+"PPML, all IDs (negatives set to 0)",Retail,2021-01,0.41447650014333814
+"PPML, all IDs (negatives set to 0)",Retail,2021-02,0.8563172972446447
+"PPML, all IDs (negatives set to 0)",Retail,2021-03,1.2128718329273884
+"PPML, all IDs (negatives set to 0)",Retail,2021-04,0.9562936166907723
+"PPML, all IDs (negatives set to 0)",Retail,2021-05,1.531098140579326
+"PPML, all IDs (negatives set to 0)",Retail,2021-06,1.3919379142385881
+"PPML, all IDs (negatives set to 0)",Retail,2021-07,1.0888153440010468
+"PPML, all IDs (negatives set to 0)",Retail,2021-08,1.390954437719063
+"PPML, all IDs (negatives set to 0)",Retail,2021-09,0.8076099613147045
+"PPML, all IDs (negatives set to 0)",Retail,2021-10,1.1630668891188418
+"PPML, all IDs (negatives set to 0)",Retail,2021-11,1.5323162755380262
+"PPML, all IDs (negatives set to 0)",Retail,2021-12,1.6119621766037364
+"PPML, all IDs (negatives set to 0)",Retail,2022-01,1.3867222638726575
+"PPML, all IDs (negatives set to 0)",Retail,2022-02,1.2315277374352671
+"PPML, all IDs (negatives set to 0)",Retail,2022-03,1.0081520721500037
+"PPML, all IDs (negatives set to 0)",Retail,2022-04,1.0733211168045205
+"PPML, all IDs (negatives set to 0)",Retail,2022-05,1.6801701115118717
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2020-01,1.5317874933344122
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2020-02,0.7797745470799466
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2020-03,0.5259663542938571
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2020-04,3.3827361723189755
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2020-05,4.804962764989371
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2020-06,7.170448038110046
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2020-07,5.637455382758738
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2020-08,7.753513707103646
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2020-09,5.435436103243008
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2020-10,1.9946509201250522
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2020-11,2.7207054241099926
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2020-12,1.2191997933403118
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2021-01,0.9802683669593792
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2021-02,1.7462090909984673
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2021-03,2.5104068745806982
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2021-04,2.4357514080064386
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2021-05,2.057939822830402
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2021-06,1.5710788340047646
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2021-07,0.9481492564765923
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2021-08,1.597795087693475
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2021-09,1.1738059733284347
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2021-10,0.048996507955341426
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2021-11,0.06362525041034892
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2021-12,0.04861745408111277
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2022-01,0.1181267079851595
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2022-02,0.08032279070881647
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2022-03,0.06237084525684307
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2022-04,0.08598312557378204
+"Ratio of sums, paired IDs (no season adj.)",Duty-free,2022-05,0.08827510465519359
+"Ratio of sums, paired IDs (no season adj.)",F&B,2020-01,0.9127516881026965
+"Ratio of sums, paired IDs (no season adj.)",F&B,2020-02,0.49581618091561663
+"Ratio of sums, paired IDs (no season adj.)",F&B,2020-03,0.3368911034535287
+"Ratio of sums, paired IDs (no season adj.)",F&B,2020-04,0.41861390395849807
+"Ratio of sums, paired IDs (no season adj.)",F&B,2020-05,0.5921639929579521
+"Ratio of sums, paired IDs (no season adj.)",F&B,2020-06,0.9159055210280129
+"Ratio of sums, paired IDs (no season adj.)",F&B,2020-07,0.8339219597346926
+"Ratio of sums, paired IDs (no season adj.)",F&B,2020-08,1.0190718934633607
+"Ratio of sums, paired IDs (no season adj.)",F&B,2020-09,0.6577449053674499
+"Ratio of sums, paired IDs (no season adj.)",F&B,2020-10,0.7875114091983577
+"Ratio of sums, paired IDs (no season adj.)",F&B,2020-11,0.9773646857824739
+"Ratio of sums, paired IDs (no season adj.)",F&B,2020-12,0.40370225549564
+"Ratio of sums, paired IDs (no season adj.)",F&B,2021-01,0.42512181427300705
+"Ratio of sums, paired IDs (no season adj.)",F&B,2021-02,0.7375644617875381
+"Ratio of sums, paired IDs (no season adj.)",F&B,2021-03,0.9800976335633573
+"Ratio of sums, paired IDs (no season adj.)",F&B,2021-04,0.9427038066600034
+"Ratio of sums, paired IDs (no season adj.)",F&B,2021-05,1.1757693777734448
+"Ratio of sums, paired IDs (no season adj.)",F&B,2021-06,0.9630961398074425
+"Ratio of sums, paired IDs (no season adj.)",F&B,2021-07,0.8550603541677368
+"Ratio of sums, paired IDs (no season adj.)",F&B,2021-08,0.9634972530028629
+"Ratio of sums, paired IDs (no season adj.)",F&B,2021-09,0.7990022352192521
+"Ratio of sums, paired IDs (no season adj.)",F&B,2021-10,0.9266909199476524
+"Ratio of sums, paired IDs (no season adj.)",F&B,2021-11,1.1015962760412747
+"Ratio of sums, paired IDs (no season adj.)",F&B,2021-12,0.8086467159504356
+"Ratio of sums, paired IDs (no season adj.)",F&B,2022-01,1.137573266391556
+"Ratio of sums, paired IDs (no season adj.)",F&B,2022-02,0.8394399316813373
+"Ratio of sums, paired IDs (no season adj.)",F&B,2022-03,0.7689846399814333
+"Ratio of sums, paired IDs (no season adj.)",F&B,2022-04,0.9958553139302642
+"Ratio of sums, paired IDs (no season adj.)",F&B,2022-05,1.1690550227276206
+"Ratio of sums, paired IDs (no season adj.)",Retail,2020-01,0.9027660518571519
+"Ratio of sums, paired IDs (no season adj.)",Retail,2020-02,0.48035472143710045
+"Ratio of sums, paired IDs (no season adj.)",Retail,2020-03,0.362434762560437
+"Ratio of sums, paired IDs (no season adj.)",Retail,2020-04,0.3839337041492456
+"Ratio of sums, paired IDs (no season adj.)",Retail,2020-05,0.6050379116741429
+"Ratio of sums, paired IDs (no season adj.)",Retail,2020-06,0.9711591897164563
+"Ratio of sums, paired IDs (no season adj.)",Retail,2020-07,0.9387202644555986
+"Ratio of sums, paired IDs (no season adj.)",Retail,2020-08,1.315635886088822
+"Ratio of sums, paired IDs (no season adj.)",Retail,2020-09,0.5841894365516944
+"Ratio of sums, paired IDs (no season adj.)",Retail,2020-10,1.0115387483738825
+"Ratio of sums, paired IDs (no season adj.)",Retail,2020-11,1.2815176153330765
+"Ratio of sums, paired IDs (no season adj.)",Retail,2020-12,0.5384962866237571
+"Ratio of sums, paired IDs (no season adj.)",Retail,2021-01,0.48908286067053414
+"Ratio of sums, paired IDs (no season adj.)",Retail,2021-02,0.8537466486886047
+"Ratio of sums, paired IDs (no season adj.)",Retail,2021-03,1.2556449710611668
+"Ratio of sums, paired IDs (no season adj.)",Retail,2021-04,1.3674991032688022
+"Ratio of sums, paired IDs (no season adj.)",Retail,2021-05,1.6675097019835385
+"Ratio of sums, paired IDs (no season adj.)",Retail,2021-06,1.6746057669946557
+"Ratio of sums, paired IDs (no season adj.)",Retail,2021-07,1.4707763202831858
+"Ratio of sums, paired IDs (no season adj.)",Retail,2021-08,1.5468630987834115
+"Ratio of sums, paired IDs (no season adj.)",Retail,2021-09,1.142532231798739
+"Ratio of sums, paired IDs (no season adj.)",Retail,2021-10,1.4403846531657023
+"Ratio of sums, paired IDs (no season adj.)",Retail,2021-11,1.7181655166574632
+"Ratio of sums, paired IDs (no season adj.)",Retail,2021-12,1.1222423186840813
+"Ratio of sums, paired IDs (no season adj.)",Retail,2022-01,1.5214496762376681
+"Ratio of sums, paired IDs (no season adj.)",Retail,2022-02,1.1836087439348335
+"Ratio of sums, paired IDs (no season adj.)",Retail,2022-03,0.9809595346185112
+"Ratio of sums, paired IDs (no season adj.)",Retail,2022-04,1.4512424648629478
+"Ratio of sums, paired IDs (no season adj.)",Retail,2022-05,1.7582764422609551

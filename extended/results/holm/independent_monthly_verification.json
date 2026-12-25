@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "all_5012_original_ID_months_reconcile_exactly": true,
+  "metadata_mapping_matches_all_original_months": true,
+  "alternate_allocation_algorithm_matches": true,
+  "same_common_support_3285_106": true,
+  "all_contract_counts_independently_recomputed": true,
+  "common_share_intersection_condition_checked": true,
+  "joint_passenger_burden_family_size_correct": true,
+  "nonpositive_variances_not_silently_regularized": true,
+  "independent_weighted_fit_rows": 522,
+  "independent_coefficient_max_difference": 5.259959134917835e-13,
+  "independent_standard_error_max_difference": 5.65075763958589e-13,
+  "inference_scope": "Approximate component-sum CR1/Bonferroni sensitivity, not finite-sample confidence theorem or future probability"
+}

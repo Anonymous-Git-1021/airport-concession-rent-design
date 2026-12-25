@@ -1,0 +1,7 @@
+﻿cohort,industry,industry_label,n_ids,n_terminal_missing_ids,n_ids_no_post_record,n_ids_with_nonterminal_gaps,terminal_missing_id_months,other_missing_id_months,observed_negative_sales_id_months,baseline_months_min,baseline_months_median,baseline_months_max,monthly_reference_sales_sum
+retained_113,면세점업,Duty-free,7,3,0,5,36,62,6,1,20,24,38291863199.1956
+retained_113,식음료업,F&B,82,52,0,7,1078,80,0,1,22.5,24,12805133260.3092
+retained_113,판매업,Retail,24,15,0,2,277,9,0,1,6,24,5968209408.9989
+dec2019_positive_115,면세점업,Duty-free,9,5,2,5,94,62,6,1,21,24,80310419332.5289
+dec2019_positive_115,식음료업,F&B,81,51,2,4,1087,46,0,1,23,24,13028430079.2766
+dec2019_positive_115,판매업,Retail,25,16,1,2,306,9,0,1,6,24,6148367767.84505

@@ -1,0 +1,10 @@
+﻿base,alternative,industry,n_months,pax_classification_changed,mixed_classification_changed,max_abs_log_sales_change,max_abs_log_pax_burden_change
+original_common,weighted_common,Duty-free,29,0,1,0.3900153746472475,0.39001537464727004
+original_common,weighted_common,F&B,29,0,2,0.395601543436343,0.3956015434363743
+original_common,weighted_common,Retail,29,0,2,0.3944050646862456,0.39440506468623987
+weighted_common,weighted_lastweek_truncated,Duty-free,29,0,0,0.03485813730483233,0.03485813730483899
+weighted_common,weighted_lastweek_truncated,F&B,29,0,0,0.055724577877814666,0.05572457787782003
+weighted_common,weighted_lastweek_truncated,Retail,29,0,0,0.04710993772870952,0.04710993772863853
+original_common_to_apr2022,weighted_common_to_apr2022,Duty-free,28,0,1,0.38914264699201156,0.38914264699202367
+original_common_to_apr2022,weighted_common_to_apr2022,F&B,28,0,2,0.3956483529609177,0.39564835296092654
+original_common_to_apr2022,weighted_common_to_apr2022,Retail,28,0,2,0.3945639415524322,0.3945639415524138

@@ -1,0 +1,7 @@
+airport,route,IDs,store_months,median_x,median_n,share_met
+Airport_A,국내선,28,644,0.854,1.047,0.831
+Airport_A,국제선,9,27,0.623,0.544,0.556
+Airport_B,국내선,13,232,0.76,0.861,0.75
+Airport_B,국제선,4,30,0.345,0.005,0.167
+Airport_C,국내선,8,148,0.898,1.07,0.831
+Airport_C,국제선,14,87,0.073,0.008,0.161

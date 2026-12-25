@@ -1,0 +1,15 @@
+﻿store_id,industry,airport,route,zone,bid_type,n_recorded,n_positive,n_baseline_recorded,n_post_recorded,n_baseline_positive,n_post_positive,first_record,last_record,status,contract_location_id,name_token,name_missing,lease_start_min,lease_end_max,n_annual_rent_values,recorded_expiry_before2020
+S0018,면세점업,Airport_A,국제선,보호구역,경쟁,4,4,4,0,4,0,2018-01,2018-04,baseline_only_positive,L0017,N0015,False,20160813,20210812,1,False
+S0019,식음료업,Airport_A,국내선,보호구역,경쟁,13,13,13,0,13,0,2018-01,2019-01,baseline_only_positive,L0018,N0016,False,20170501,20220430,5,False
+S0035,식음료업,Airport_A,국내선,일반구역,경쟁,23,23,23,0,23,0,2018-02,2019-12,baseline_only_positive,L0023,N0028,False,20171201,20221130,3,False
+S0047,식음료업,Airport_A,국내선,일반구역,수의,6,6,6,0,6,0,2018-01,2018-06,baseline_only_positive,L0028,N0038,False,20171211,20211210,1,False
+S0055,식음료업,Airport_A,국내선,일반구역,경쟁,1,1,1,0,1,0,2018-12,2018-12,baseline_only_positive,L0036,N0045,False,20181010,20221009,1,False
+S0116,식음료업,Airport_C,국내선,일반구역,경쟁,14,14,14,0,14,0,2018-01,2019-02,baseline_only_positive,L0096,N0094,False,20171103,20211102,2,False
+S0124,판매업,Airport_C,국내선,일반구역,경쟁,2,2,2,0,2,0,2019-09,2019-10,baseline_only_positive,L0104,N0101,False,20190826,20230825,1,False
+S0148,식음료업,Airport_B,,,,1,1,1,0,1,0,2018-11,2018-11,baseline_only_positive,L0128,,True,,,0,False
+S0175,판매업,Airport_B,국제선,보호구역,경쟁,5,5,5,0,5,0,2019-03,2019-07,baseline_only_positive,L0155,N0138,False,20190326,20240325,1,False
+S0185,판매업,Airport_B,국내선,일반구역,경쟁,22,22,22,0,22,0,2018-01,2019-10,baseline_only_positive,L0165,N0146,False,20160519,20200518,2,False
+S0186,판매업,Airport_B,일반건물,기타,경쟁,22,22,22,0,22,0,2018-01,2019-10,baseline_only_positive,L0166,N0146,False,20160519,20200518,2,False
+S0200,식음료업,Airport_B,국내선,일반구역,경쟁,5,5,5,0,5,0,2018-08,2018-12,baseline_only_positive,L0180,N0158,False,20180710,20230816,1,False
+S0205,식음료업,Airport_B,,,,6,6,6,0,6,0,2019-04,2019-09,baseline_only_positive,L0185,,True,,,0,False
+S0212,식음료업,Airport_B,,,,1,1,1,0,1,0,2019-10,2019-10,baseline_only_positive,L0192,,True,,,0,False

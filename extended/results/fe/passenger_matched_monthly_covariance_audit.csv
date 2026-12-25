@@ -1,0 +1,6 @@
+﻿sample,frequency,outcome,component,min_eigenvalue,nonpositive_diagonals,full_design_rank,n_obs,n_ids,n_yearmonths,df_t
+passenger_matched,monthly,sales,store,-1.2057429586365715e-15,0,204,3285,106,53,52
+passenger_matched,monthly,sales,time,-5.063445224837533e-16,0,204,3285,106,53,52
+passenger_matched,monthly,sales,intersection,0.00016912020702289701,0,204,3285,106,53,52
+passenger_matched,monthly,sales,two,-0.8651699104953562,3,204,3285,106,53,52
+passenger_matched,monthly,sales,plus,-9.11018360778529e-16,0,204,3285,106,53,52

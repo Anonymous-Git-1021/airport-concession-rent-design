@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "source_rows": 5012,
+  "source_ids": 248,
+  "source_files_unchanged": true,
+  "baseline": "Mean of all observed2018--2019 monthly net sales, one positive reference per selected administrative ID",
+  "stress_window": "2020-01 through2022-05;29 calendar months",
+  "scenarios_evaluated": [
+    "observed_support_ratio",
+    "terminal_zero_evaluable_support_ratio",
+    "all_missing_zero_fixed_cohort_ratio",
+    "terminal_zero_other_reference_fixed_cohort_ratio"
+  ],
+  "zero_scenario_assumption": "Unobserved net sales are set to zero; observed negative values retained. Lower-bound interpretation conditional on nonnegative unobserved net sales.",
+  "caveats": [
+    "Administrative histories may split through renewal or coding; no physical closure identification.",
+    "Current113 cohort conditions on positive pre/post activity; Dec2019 cohort is chosen only with pre2020 observed activity.",
+    "All-missing-zero is a hypothetical stress path, not estimated missing data or an attrition-corrected causal estimate.",
+    "Fixed-cohort level ratios differ from FE geometric indices and from recorded rent-weighted airport revenue.",
+    "No standard errors or significance claims are attached to these deterministic scenario comparisons.",
+    "Baseline means use unequal observed histories; period results are not seasonally adjusted.",
+    "No replacement ID is inferred; cohort counts do not trace continuity of physical premises."
+  ],
+  "validation": {
+    "all_aggregate_monthly_scenario_sales_positive": true,
+    "observed_values_preserved": true,
+    "fixed_denominators_verified": true,
+    "denominator_coverage_identity_verified": true,
+    "retained_terminal_ids": 70,
+    "retained_terminal_cells": 1391,
+    "retained_other_missing_cells": 151,
+    "baseline_only_14_all_end_before2020": true
+  },
+  "numpy_version": "2.4.6",
+  "pandas_version": "3.0.3"
+}

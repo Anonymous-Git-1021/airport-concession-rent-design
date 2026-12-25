@@ -1,0 +1,4 @@
+﻿sample,reason,rows,ids,iteration
+all_observed_nonnegative,negative or nonfinite observed sales: not imputed to zero,7,3,-1
+all_observed_nonnegative,zero-only ID FE separation,7,7,0
+all_observed_nonnegative,singleton ID FE,7,7,0

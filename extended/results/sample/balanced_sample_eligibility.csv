@@ -1,0 +1,49 @@
+﻿specification,airport,industry,required_months,ids,store_months
+full_53_months_positive,All airports,면세점업,53,0,0
+full_53_months_positive,All airports,식음료업,53,5,265
+full_53_months_positive,All airports,판매업,53,2,106
+full_53_months_positive,Airport_A,면세점업,53,0,0
+full_53_months_positive,Airport_A,식음료업,53,3,159
+full_53_months_positive,Airport_A,판매업,53,2,106
+full_53_months_positive,Airport_B,면세점업,53,0,0
+full_53_months_positive,Airport_B,식음료업,53,2,106
+full_53_months_positive,Airport_B,판매업,53,0,0
+full_53_months_positive,Airport_C,면세점업,53,0,0
+full_53_months_positive,Airport_C,식음료업,53,0,0
+full_53_months_positive,Airport_C,판매업,53,0,0
+2019_Jan_to_2022_May_positive,All airports,면세점업,41,0,0
+2019_Jan_to_2022_May_positive,All airports,식음료업,41,20,820
+2019_Jan_to_2022_May_positive,All airports,판매업,41,5,205
+2019_Jan_to_2022_May_positive,Airport_A,면세점업,41,0,0
+2019_Jan_to_2022_May_positive,Airport_A,식음료업,41,18,738
+2019_Jan_to_2022_May_positive,Airport_A,판매업,41,4,164
+2019_Jan_to_2022_May_positive,Airport_B,면세점업,41,0,0
+2019_Jan_to_2022_May_positive,Airport_B,식음료업,41,2,82
+2019_Jan_to_2022_May_positive,Airport_B,판매업,41,1,41
+2019_Jan_to_2022_May_positive,Airport_C,면세점업,41,0,0
+2019_Jan_to_2022_May_positive,Airport_C,식음료업,41,0,0
+2019_Jan_to_2022_May_positive,Airport_C,판매업,41,0,0
+Jan_May_all_five_years_positive,All airports,면세점업,25,0,0
+Jan_May_all_five_years_positive,All airports,식음료업,25,5,125
+Jan_May_all_five_years_positive,All airports,판매업,25,2,50
+Jan_May_all_five_years_positive,Airport_A,면세점업,25,0,0
+Jan_May_all_five_years_positive,Airport_A,식음료업,25,3,75
+Jan_May_all_five_years_positive,Airport_A,판매업,25,2,50
+Jan_May_all_five_years_positive,Airport_B,면세점업,25,0,0
+Jan_May_all_five_years_positive,Airport_B,식음료업,25,2,50
+Jan_May_all_five_years_positive,Airport_B,판매업,25,0,0
+Jan_May_all_five_years_positive,Airport_C,면세점업,25,0,0
+Jan_May_all_five_years_positive,Airport_C,식음료업,25,0,0
+Jan_May_all_five_years_positive,Airport_C,판매업,25,0,0
+Jan_May_2019_and_2022_positive,All airports,면세점업,10,1,10
+Jan_May_2019_and_2022_positive,All airports,식음료업,10,21,210
+Jan_May_2019_and_2022_positive,All airports,판매업,10,5,50
+Jan_May_2019_and_2022_positive,Airport_A,면세점업,10,1,10
+Jan_May_2019_and_2022_positive,Airport_A,식음료업,10,18,180
+Jan_May_2019_and_2022_positive,Airport_A,판매업,10,4,40
+Jan_May_2019_and_2022_positive,Airport_B,면세점업,10,0,0
+Jan_May_2019_and_2022_positive,Airport_B,식음료업,10,2,20
+Jan_May_2019_and_2022_positive,Airport_B,판매업,10,1,10
+Jan_May_2019_and_2022_positive,Airport_C,면세점업,10,0,0
+Jan_May_2019_and_2022_positive,Airport_C,식음료업,10,1,10
+Jan_May_2019_and_2022_positive,Airport_C,판매업,10,0,0

@@ -1,0 +1,13 @@
+﻿category,rule,H_star
+Duty-free,ws_or_MAG,none
+Duty-free,fixed,none
+Duty-free,sales_linked,none
+Duty-free,passenger,none
+F&B,ws_or_MAG,7
+F&B,fixed,29
+F&B,sales_linked,none
+F&B,passenger,none
+Retail,ws_or_MAG,5
+Retail,fixed,13
+Retail,sales_linked,26
+Retail,passenger,29

@@ -1,0 +1,8 @@
+{
+  "series": "Bank of Korea ECOS 901Y009, item 0, monthly all-items CPI, 2020=100",
+  "vintage": "retrieved 2026-11-25",
+  "months": 53,
+  "transformation": "sales_real=sales_nominal*100/CPI_month; transactions unchanged; identical FE samples and seasonal controls",
+  "nominal_contract_maps_changed": false,
+  "composition_adjusted": false
+}

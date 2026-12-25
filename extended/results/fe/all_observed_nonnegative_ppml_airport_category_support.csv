@@ -1,0 +1,10 @@
+﻿airport,industry,observations,ids,zero_sales
+Airport_A,면세점업,98,6,0
+Airport_A,식음료업,1787,66,0
+Airport_A,판매업,344,12,0
+Airport_B,면세점업,117,7,1
+Airport_B,식음료업,922,53,2
+Airport_B,판매업,531,36,2
+Airport_C,면세점업,116,5,2
+Airport_C,식음료업,868,38,1
+Airport_C,판매업,208,11,0

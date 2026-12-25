@@ -1,0 +1,10 @@
+﻿field,definition
+observed_support_ratio,Observed sales divided by baseline B_i summed only over IDs with an observed row in the evaluated month; changing support; pooled period ratio uses sums of numerator and denominator across months.
+terminal_zero_evaluable_support_ratio,Observed sales divided by B_i for observed rows plus terminal missing rows assigned zero. Other missing rows remain excluded. This is NOT a fixed-full-cohort lower bound.
+all_missing_zero_fixed_cohort_ratio,Observed sales plus zero for ALL missing rows divided by the full fixed-cohort B_i sum. Conditional lower bound only if unobserved net sales in every declared missing cell are nonnegative.
+terminal_zero_other_reference_fixed_cohort_ratio,"Terminal gaps assigned zero, other gaps assigned B_i, full-cohort denominator. Explicit sensitivity assumption; not a bound."
+baseline_monthly_sales,"B_i: arithmetic mean of all observed monthly net sales in2018--2019, including any observed zero/negative records. All selected B_i are positive. No seasonal adjustment; no artificial baseline for missing months."
+terminal_missing,"No observed row and calendar month later than ID's last recorded month, using any recorded value, not only positive values. Does not identify closure."
+other_missing,"A missing row on or before ID's last recorded month, including pre-first-post and intermittent gaps."
+individual_feasible_counts,"Conditional level-constraint checks with c=1.5,h=0.8,R_i>0 and rho_i=R_i/B_i. Positive observed rows pass iff S_i/B_i >=h/c. Observed/hypothetical zeros fail h>0. Negative net-sales rows are preserved in sums and excluded from the nonnegative-sales feasibility domain. Counts do not establish tenant profitability or actual contract effects."
+period_aggregation,"For a multi-month period, sum monthly sales and corresponding reference exposures before division. This is a ratio of sums, not an unweighted mean of monthly changing-support ratios."

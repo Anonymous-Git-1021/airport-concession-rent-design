@@ -1,0 +1,49 @@
+﻿sample,industry,c,h,feasible_months,total_months,all_month_feasible,common_w_lower,common_w_upper,common_interval_width,strict_hybrid_exists
+Original POS sample,Duty-free,1.25,0.8,0,29,False,0.9996582002529476,0.20027343979764198,0.0,False
+Original POS sample,Duty-free,1.5,0.8,0,29,False,0.999316400505895,0.20027343979764198,0.0,False
+Original POS sample,Duty-free,2.0,0.8,1,29,False,0.99863280101179,0.20027343979764198,0.0,False
+Original POS sample,Duty-free,3.0,0.8,1,29,False,0.9972656020235801,0.20027343979764198,0.0,False
+Original POS sample,Duty-free,2.0,0.5,1,29,False,0.99863280101179,0.500683599494105,0.0,False
+Original POS sample,Duty-free,3.0,0.5,2,29,False,0.9972656020235801,0.500683599494105,0.0,False
+Original POS sample,Duty-free,1.5,0.5,1,29,False,0.999316400505895,0.500683599494105,0.0,False
+Original POS sample,Duty-free,1.5,0.9,0,29,False,0.999316400505895,0.10013671989882099,0.0,False
+Original POS sample,Food and beverage,1.25,0.8,16,29,False,0.9084097695499458,0.27327218436004336,0.0,False
+Original POS sample,Food and beverage,1.5,0.8,21,29,False,0.8168195390998917,0.27327218436004336,0.0,False
+Original POS sample,Food and beverage,2.0,0.8,25,29,False,0.6336390781997832,0.27327218436004336,0.0,False
+Original POS sample,Food and beverage,3.0,0.8,29,29,True,0.26727815639956637,0.27327218436004336,0.005994027960476989,True
+Original POS sample,Food and beverage,2.0,0.5,29,29,True,0.6336390781997832,0.6831804609001085,0.049541382700325376,True
+Original POS sample,Food and beverage,3.0,0.5,29,29,True,0.26727815639956637,0.6831804609001085,0.41590230450054216,True
+Original POS sample,Food and beverage,1.5,0.5,26,29,False,0.8168195390998917,0.6831804609001085,0.0,False
+Original POS sample,Food and beverage,1.5,0.9,17,29,False,0.8168195390998917,0.13663609218002168,0.0,False
+Original POS sample,Retail,1.25,0.8,22,29,False,0.937724660050166,0.24982027195986717,0.0,False
+Original POS sample,Retail,1.5,0.8,24,29,False,0.8754493201003318,0.24982027195986717,0.0,False
+Original POS sample,Retail,2.0,0.8,28,29,False,0.7508986402006639,0.24982027195986717,0.0,False
+Original POS sample,Retail,3.0,0.8,28,29,False,0.5017972804013276,0.24982027195986717,0.0,False
+Original POS sample,Retail,2.0,0.5,28,29,False,0.7508986402006639,0.6245506798996681,0.0,False
+Original POS sample,Retail,3.0,0.5,29,29,True,0.5017972804013276,0.6245506798996681,0.12275339949834041,True
+Original POS sample,Retail,1.5,0.5,28,29,False,0.8754493201003318,0.6245506798996681,0.0,False
+Original POS sample,Retail,1.5,0.9,23,29,False,0.8754493201003318,0.12491013597993358,0.0,False
+Passenger-matched sample,Duty-free,1.25,0.8,0,29,False,0.9992385144974273,0.20060918840205813,0.0,False
+Passenger-matched sample,Duty-free,1.5,0.8,0,29,False,0.9984770289948546,0.20060918840205813,0.0,False
+Passenger-matched sample,Duty-free,2.0,0.8,1,29,False,0.9969540579897093,0.20060918840205813,0.0,False
+Passenger-matched sample,Duty-free,3.0,0.8,1,29,False,0.9939081159794184,0.20060918840205813,0.0,False
+Passenger-matched sample,Duty-free,2.0,0.5,1,29,False,0.9969540579897093,0.5015229710051454,0.0,False
+Passenger-matched sample,Duty-free,3.0,0.5,2,29,False,0.9939081159794184,0.5015229710051454,0.0,False
+Passenger-matched sample,Duty-free,1.5,0.5,1,29,False,0.9984770289948546,0.5015229710051454,0.0,False
+Passenger-matched sample,Duty-free,1.5,0.9,0,29,False,0.9984770289948546,0.10030459420102907,0.0,False
+Passenger-matched sample,Food and beverage,1.25,0.8,16,29,False,0.9063512722536005,0.2749189821971196,0.0,False
+Passenger-matched sample,Food and beverage,1.5,0.8,23,29,False,0.812702544507201,0.2749189821971196,0.0,False
+Passenger-matched sample,Food and beverage,2.0,0.8,25,29,False,0.6254050890144018,0.2749189821971196,0.0,False
+Passenger-matched sample,Food and beverage,3.0,0.8,29,29,True,0.2508101780288038,0.2749189821971196,0.02410880416831579,True
+Passenger-matched sample,Food and beverage,2.0,0.5,29,29,True,0.6254050890144018,0.6872974554927991,0.06189236647839724,True
+Passenger-matched sample,Food and beverage,3.0,0.5,29,29,True,0.2508101780288038,0.6872974554927991,0.4364872774639953,True
+Passenger-matched sample,Food and beverage,1.5,0.5,26,29,False,0.812702544507201,0.6872974554927991,0.0,False
+Passenger-matched sample,Food and beverage,1.5,0.9,19,29,False,0.812702544507201,0.1374594910985598,0.0,False
+Passenger-matched sample,Retail,1.25,0.8,24,29,False,0.937428997860223,0.2500568017118214,0.0,False
+Passenger-matched sample,Retail,1.5,0.8,25,29,False,0.8748579957204464,0.2500568017118214,0.0,False
+Passenger-matched sample,Retail,2.0,0.8,28,29,False,0.7497159914408927,0.2500568017118214,0.0,False
+Passenger-matched sample,Retail,3.0,0.8,28,29,False,0.49943198288178536,0.2500568017118214,0.0,False
+Passenger-matched sample,Retail,2.0,0.5,28,29,False,0.7497159914408927,0.6251420042795536,0.0,False
+Passenger-matched sample,Retail,3.0,0.5,29,29,True,0.49943198288178536,0.6251420042795536,0.1257100213977682,True
+Passenger-matched sample,Retail,1.5,0.5,28,29,False,0.8748579957204464,0.6251420042795536,0.0,False
+Passenger-matched sample,Retail,1.5,0.9,24,29,False,0.8748579957204464,0.1250284008559107,0.0,False

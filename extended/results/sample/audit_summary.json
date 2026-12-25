@@ -1,0 +1,15 @@
+{
+  "processed_rows": 5012,
+  "processed_ids": 248,
+  "positive_rows": 4990,
+  "positive_ids": 241,
+  "original_regression_rows": 3426,
+  "original_regression_ids": 113,
+  "original_regression_key_sets_equal": true,
+  "passenger_rows": 3285,
+  "passenger_ids": 106,
+  "passenger_records_supported_by_original_POS": true,
+  "max_aggregate_decomposition_error": 8.881784197001252e-16,
+  "all_records_preserved_in_input": true,
+  "output_identifiers_pseudonymized": true
+}

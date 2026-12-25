@@ -1,0 +1,421 @@
+﻿airport,industry,status,year_month,ids,record_boundary
+Airport_A,면세점업,baseline_only_positive,2018-01,1,first_positive_month
+Airport_A,면세점업,post_only_positive,2021-04,1,first_positive_month
+Airport_A,면세점업,post_only_positive,2022-01,1,first_positive_month
+Airport_A,면세점업,retained,2018-01,1,first_positive_month
+Airport_A,면세점업,retained,2018-04,1,first_positive_month
+Airport_A,면세점업,retained,2019-01,1,first_positive_month
+Airport_A,식음료업,baseline_only_positive,2018-01,9,first_positive_month
+Airport_A,식음료업,baseline_only_positive,2018-02,2,first_positive_month
+Airport_A,식음료업,baseline_only_positive,2018-12,1,first_positive_month
+Airport_A,식음료업,baseline_only_positive,2019-01,1,first_positive_month
+Airport_A,식음료업,baseline_only_positive,2019-03,1,first_positive_month
+Airport_A,식음료업,baseline_only_positive,2019-04,1,first_positive_month
+Airport_A,식음료업,post_only_positive,2020-01,1,first_positive_month
+Airport_A,식음료업,post_only_positive,2020-03,1,first_positive_month
+Airport_A,식음료업,post_only_positive,2020-06,3,first_positive_month
+Airport_A,식음료업,post_only_positive,2020-07,1,first_positive_month
+Airport_A,식음료업,post_only_positive,2020-08,1,first_positive_month
+Airport_A,식음료업,post_only_positive,2020-09,2,first_positive_month
+Airport_A,식음료업,post_only_positive,2020-11,1,first_positive_month
+Airport_A,식음료업,post_only_positive,2021-01,1,first_positive_month
+Airport_A,식음료업,post_only_positive,2021-02,1,first_positive_month
+Airport_A,식음료업,post_only_positive,2021-04,1,first_positive_month
+Airport_A,식음료업,post_only_positive,2021-06,1,first_positive_month
+Airport_A,식음료업,retained,2018-01,11,first_positive_month
+Airport_A,식음료업,retained,2018-02,14,first_positive_month
+Airport_A,식음료업,retained,2018-04,1,first_positive_month
+Airport_A,식음료업,retained,2018-05,1,first_positive_month
+Airport_A,식음료업,retained,2018-07,2,first_positive_month
+Airport_A,식음료업,retained,2018-09,1,first_positive_month
+Airport_A,식음료업,retained,2018-10,2,first_positive_month
+Airport_A,식음료업,retained,2018-12,1,first_positive_month
+Airport_A,식음료업,retained,2019-01,1,first_positive_month
+Airport_A,식음료업,retained,2019-04,1,first_positive_month
+Airport_A,식음료업,retained,2019-05,2,first_positive_month
+Airport_A,식음료업,retained,2019-06,1,first_positive_month
+Airport_A,식음료업,retained,2019-11,1,first_positive_month
+Airport_A,판매업,baseline_only_positive,2018-01,2,first_positive_month
+Airport_A,판매업,baseline_only_positive,2018-07,1,first_positive_month
+Airport_A,판매업,post_only_positive,2020-05,1,first_positive_month
+Airport_A,판매업,post_only_positive,2020-12,1,first_positive_month
+Airport_A,판매업,retained,2018-01,3,first_positive_month
+Airport_A,판매업,retained,2018-10,1,first_positive_month
+Airport_A,판매업,retained,2018-12,1,first_positive_month
+Airport_A,판매업,retained,2019-08,2,first_positive_month
+Airport_B,면세점업,baseline_only_positive,2018-01,3,first_positive_month
+Airport_B,면세점업,baseline_only_positive,2018-02,1,first_positive_month
+Airport_B,면세점업,post_only_positive,2021-09,1,first_positive_month
+Airport_B,면세점업,retained,2018-05,1,first_positive_month
+Airport_B,면세점업,retained,2019-12,1,first_positive_month
+Airport_B,식음료업,baseline_only_positive,2018-01,11,first_positive_month
+Airport_B,식음료업,baseline_only_positive,2018-08,1,first_positive_month
+Airport_B,식음료업,baseline_only_positive,2018-09,2,first_positive_month
+Airport_B,식음료업,baseline_only_positive,2018-11,1,first_positive_month
+Airport_B,식음료업,baseline_only_positive,2019-04,1,first_positive_month
+Airport_B,식음료업,baseline_only_positive,2019-10,1,first_positive_month
+Airport_B,식음료업,post_only_positive,2020-01,1,first_positive_month
+Airport_B,식음료업,post_only_positive,2020-02,1,first_positive_month
+Airport_B,식음료업,post_only_positive,2020-07,4,first_positive_month
+Airport_B,식음료업,post_only_positive,2020-10,4,first_positive_month
+Airport_B,식음료업,post_only_positive,2020-12,3,first_positive_month
+Airport_B,식음료업,post_only_positive,2021-02,1,first_positive_month
+Airport_B,식음료업,post_only_positive,2021-03,1,first_positive_month
+Airport_B,식음료업,post_only_positive,2021-04,1,first_positive_month
+Airport_B,식음료업,post_only_positive,2021-07,2,first_positive_month
+Airport_B,식음료업,post_only_positive,2022-01,1,first_positive_month
+Airport_B,식음료업,post_only_positive,2022-04,1,first_positive_month
+Airport_B,식음료업,post_only_positive,2022-05,1,first_positive_month
+Airport_B,식음료업,retained,2018-01,5,first_positive_month
+Airport_B,식음료업,retained,2018-10,1,first_positive_month
+Airport_B,식음료업,retained,2018-12,2,first_positive_month
+Airport_B,식음료업,retained,2019-02,1,first_positive_month
+Airport_B,식음료업,retained,2019-08,3,first_positive_month
+Airport_B,식음료업,retained,2019-09,5,first_positive_month
+Airport_B,식음료업,retained,2019-12,3,first_positive_month
+Airport_B,판매업,baseline_only_positive,2018-01,10,first_positive_month
+Airport_B,판매업,baseline_only_positive,2018-04,1,first_positive_month
+Airport_B,판매업,baseline_only_positive,2018-12,1,first_positive_month
+Airport_B,판매업,baseline_only_positive,2019-03,1,first_positive_month
+Airport_B,판매업,post_only_positive,2020-02,1,first_positive_month
+Airport_B,판매업,post_only_positive,2020-06,1,first_positive_month
+Airport_B,판매업,post_only_positive,2020-09,1,first_positive_month
+Airport_B,판매업,post_only_positive,2020-12,1,first_positive_month
+Airport_B,판매업,post_only_positive,2021-05,3,first_positive_month
+Airport_B,판매업,post_only_positive,2021-06,1,first_positive_month
+Airport_B,판매업,post_only_positive,2021-09,1,first_positive_month
+Airport_B,판매업,post_only_positive,2021-11,2,first_positive_month
+Airport_B,판매업,retained,2018-01,2,first_positive_month
+Airport_B,판매업,retained,2018-12,1,first_positive_month
+Airport_B,판매업,retained,2019-05,1,first_positive_month
+Airport_B,판매업,retained,2019-06,1,first_positive_month
+Airport_B,판매업,retained,2019-07,2,first_positive_month
+Airport_B,판매업,retained,2019-10,3,first_positive_month
+Airport_B,판매업,retained,2019-12,2,first_positive_month
+Airport_C,면세점업,baseline_only_positive,2018-01,1,first_positive_month
+Airport_C,면세점업,post_only_positive,2020-12,1,first_positive_month
+Airport_C,면세점업,post_only_positive,2021-12,1,first_positive_month
+Airport_C,면세점업,retained,2018-01,1,first_positive_month
+Airport_C,면세점업,retained,2019-02,1,first_positive_month
+Airport_C,식음료업,baseline_only_positive,2018-01,7,first_positive_month
+Airport_C,식음료업,post_only_positive,2020-04,1,first_positive_month
+Airport_C,식음료업,post_only_positive,2020-06,2,first_positive_month
+Airport_C,식음료업,post_only_positive,2020-10,1,first_positive_month
+Airport_C,식음료업,post_only_positive,2021-01,1,first_positive_month
+Airport_C,식음료업,post_only_positive,2021-06,1,first_positive_month
+Airport_C,식음료업,post_only_positive,2021-07,1,first_positive_month
+Airport_C,식음료업,post_only_positive,2021-12,1,first_positive_month
+Airport_C,식음료업,retained,2018-01,11,first_positive_month
+Airport_C,식음료업,retained,2018-03,1,first_positive_month
+Airport_C,식음료업,retained,2018-10,1,first_positive_month
+Airport_C,식음료업,retained,2019-01,2,first_positive_month
+Airport_C,식음료업,retained,2019-02,2,first_positive_month
+Airport_C,식음료업,retained,2019-03,1,first_positive_month
+Airport_C,식음료업,retained,2019-04,1,first_positive_month
+Airport_C,식음료업,retained,2019-06,1,first_positive_month
+Airport_C,식음료업,retained,2019-08,1,first_positive_month
+Airport_C,식음료업,retained,2019-11,1,first_positive_month
+Airport_C,식음료업,retained,2019-12,1,first_positive_month
+Airport_C,판매업,baseline_only_positive,2018-01,2,first_positive_month
+Airport_C,판매업,baseline_only_positive,2019-09,1,first_positive_month
+Airport_C,판매업,post_only_positive,2020-11,1,first_positive_month
+Airport_C,판매업,post_only_positive,2020-12,1,first_positive_month
+Airport_C,판매업,post_only_positive,2021-07,1,first_positive_month
+Airport_C,판매업,retained,2018-01,1,first_positive_month
+Airport_C,판매업,retained,2019-09,2,first_positive_month
+Airport_C,판매업,retained,2019-10,2,first_positive_month
+All airports,면세점업,baseline_only_positive,2018-01,5,first_positive_month
+All airports,면세점업,baseline_only_positive,2018-02,1,first_positive_month
+All airports,면세점업,post_only_positive,2020-12,1,first_positive_month
+All airports,면세점업,post_only_positive,2021-04,1,first_positive_month
+All airports,면세점업,post_only_positive,2021-09,1,first_positive_month
+All airports,면세점업,post_only_positive,2021-12,1,first_positive_month
+All airports,면세점업,post_only_positive,2022-01,1,first_positive_month
+All airports,면세점업,retained,2018-01,2,first_positive_month
+All airports,면세점업,retained,2018-04,1,first_positive_month
+All airports,면세점업,retained,2018-05,1,first_positive_month
+All airports,면세점업,retained,2019-01,1,first_positive_month
+All airports,면세점업,retained,2019-02,1,first_positive_month
+All airports,면세점업,retained,2019-12,1,first_positive_month
+All airports,식음료업,baseline_only_positive,2018-01,27,first_positive_month
+All airports,식음료업,baseline_only_positive,2018-02,2,first_positive_month
+All airports,식음료업,baseline_only_positive,2018-08,1,first_positive_month
+All airports,식음료업,baseline_only_positive,2018-09,2,first_positive_month
+All airports,식음료업,baseline_only_positive,2018-11,1,first_positive_month
+All airports,식음료업,baseline_only_positive,2018-12,1,first_positive_month
+All airports,식음료업,baseline_only_positive,2019-01,1,first_positive_month
+All airports,식음료업,baseline_only_positive,2019-03,1,first_positive_month
+All airports,식음료업,baseline_only_positive,2019-04,2,first_positive_month
+All airports,식음료업,baseline_only_positive,2019-10,1,first_positive_month
+All airports,식음료업,post_only_positive,2020-01,2,first_positive_month
+All airports,식음료업,post_only_positive,2020-02,1,first_positive_month
+All airports,식음료업,post_only_positive,2020-03,1,first_positive_month
+All airports,식음료업,post_only_positive,2020-04,1,first_positive_month
+All airports,식음료업,post_only_positive,2020-06,5,first_positive_month
+All airports,식음료업,post_only_positive,2020-07,5,first_positive_month
+All airports,식음료업,post_only_positive,2020-08,1,first_positive_month
+All airports,식음료업,post_only_positive,2020-09,2,first_positive_month
+All airports,식음료업,post_only_positive,2020-10,5,first_positive_month
+All airports,식음료업,post_only_positive,2020-11,1,first_positive_month
+All airports,식음료업,post_only_positive,2020-12,3,first_positive_month
+All airports,식음료업,post_only_positive,2021-01,2,first_positive_month
+All airports,식음료업,post_only_positive,2021-02,2,first_positive_month
+All airports,식음료업,post_only_positive,2021-03,1,first_positive_month
+All airports,식음료업,post_only_positive,2021-04,2,first_positive_month
+All airports,식음료업,post_only_positive,2021-06,2,first_positive_month
+All airports,식음료업,post_only_positive,2021-07,3,first_positive_month
+All airports,식음료업,post_only_positive,2021-12,1,first_positive_month
+All airports,식음료업,post_only_positive,2022-01,1,first_positive_month
+All airports,식음료업,post_only_positive,2022-04,1,first_positive_month
+All airports,식음료업,post_only_positive,2022-05,1,first_positive_month
+All airports,식음료업,retained,2018-01,27,first_positive_month
+All airports,식음료업,retained,2018-02,14,first_positive_month
+All airports,식음료업,retained,2018-03,1,first_positive_month
+All airports,식음료업,retained,2018-04,1,first_positive_month
+All airports,식음료업,retained,2018-05,1,first_positive_month
+All airports,식음료업,retained,2018-07,2,first_positive_month
+All airports,식음료업,retained,2018-09,1,first_positive_month
+All airports,식음료업,retained,2018-10,4,first_positive_month
+All airports,식음료업,retained,2018-12,3,first_positive_month
+All airports,식음료업,retained,2019-01,3,first_positive_month
+All airports,식음료업,retained,2019-02,3,first_positive_month
+All airports,식음료업,retained,2019-03,1,first_positive_month
+All airports,식음료업,retained,2019-04,2,first_positive_month
+All airports,식음료업,retained,2019-05,2,first_positive_month
+All airports,식음료업,retained,2019-06,2,first_positive_month
+All airports,식음료업,retained,2019-08,4,first_positive_month
+All airports,식음료업,retained,2019-09,5,first_positive_month
+All airports,식음료업,retained,2019-11,2,first_positive_month
+All airports,식음료업,retained,2019-12,4,first_positive_month
+All airports,판매업,baseline_only_positive,2018-01,14,first_positive_month
+All airports,판매업,baseline_only_positive,2018-04,1,first_positive_month
+All airports,판매업,baseline_only_positive,2018-07,1,first_positive_month
+All airports,판매업,baseline_only_positive,2018-12,1,first_positive_month
+All airports,판매업,baseline_only_positive,2019-03,1,first_positive_month
+All airports,판매업,baseline_only_positive,2019-09,1,first_positive_month
+All airports,판매업,post_only_positive,2020-02,1,first_positive_month
+All airports,판매업,post_only_positive,2020-05,1,first_positive_month
+All airports,판매업,post_only_positive,2020-06,1,first_positive_month
+All airports,판매업,post_only_positive,2020-09,1,first_positive_month
+All airports,판매업,post_only_positive,2020-11,1,first_positive_month
+All airports,판매업,post_only_positive,2020-12,3,first_positive_month
+All airports,판매업,post_only_positive,2021-05,3,first_positive_month
+All airports,판매업,post_only_positive,2021-06,1,first_positive_month
+All airports,판매업,post_only_positive,2021-07,1,first_positive_month
+All airports,판매업,post_only_positive,2021-09,1,first_positive_month
+All airports,판매업,post_only_positive,2021-11,2,first_positive_month
+All airports,판매업,retained,2018-01,6,first_positive_month
+All airports,판매업,retained,2018-10,1,first_positive_month
+All airports,판매업,retained,2018-12,2,first_positive_month
+All airports,판매업,retained,2019-05,1,first_positive_month
+All airports,판매업,retained,2019-06,1,first_positive_month
+All airports,판매업,retained,2019-07,2,first_positive_month
+All airports,판매업,retained,2019-08,2,first_positive_month
+All airports,판매업,retained,2019-09,2,first_positive_month
+All airports,판매업,retained,2019-10,5,first_positive_month
+All airports,판매업,retained,2019-12,2,first_positive_month
+Airport_A,면세점업,baseline_only_positive,2018-04,1,last_positive_month
+Airport_A,면세점업,post_only_positive,2021-12,1,last_positive_month
+Airport_A,면세점업,post_only_positive,2022-05,1,last_positive_month
+Airport_A,면세점업,retained,2020-03,1,last_positive_month
+Airport_A,면세점업,retained,2021-12,1,last_positive_month
+Airport_A,면세점업,retained,2022-05,1,last_positive_month
+Airport_A,식음료업,baseline_only_positive,2018-01,1,last_positive_month
+Airport_A,식음료업,baseline_only_positive,2018-02,1,last_positive_month
+Airport_A,식음료업,baseline_only_positive,2018-03,1,last_positive_month
+Airport_A,식음료업,baseline_only_positive,2018-05,1,last_positive_month
+Airport_A,식음료업,baseline_only_positive,2018-06,1,last_positive_month
+Airport_A,식음료업,baseline_only_positive,2018-09,1,last_positive_month
+Airport_A,식음료업,baseline_only_positive,2018-12,1,last_positive_month
+Airport_A,식음료업,baseline_only_positive,2019-01,3,last_positive_month
+Airport_A,식음료업,baseline_only_positive,2019-03,1,last_positive_month
+Airport_A,식음료업,baseline_only_positive,2019-04,1,last_positive_month
+Airport_A,식음료업,baseline_only_positive,2019-05,1,last_positive_month
+Airport_A,식음료업,baseline_only_positive,2019-11,1,last_positive_month
+Airport_A,식음료업,baseline_only_positive,2019-12,1,last_positive_month
+Airport_A,식음료업,post_only_positive,2021-01,1,last_positive_month
+Airport_A,식음료업,post_only_positive,2021-03,2,last_positive_month
+Airport_A,식음료업,post_only_positive,2022-03,1,last_positive_month
+Airport_A,식음료업,post_only_positive,2022-05,10,last_positive_month
+Airport_A,식음료업,retained,2020-03,7,last_positive_month
+Airport_A,식음료업,retained,2020-05,3,last_positive_month
+Airport_A,식음료업,retained,2020-07,3,last_positive_month
+Airport_A,식음료업,retained,2020-11,2,last_positive_month
+Airport_A,식음료업,retained,2021-01,1,last_positive_month
+Airport_A,식음료업,retained,2021-02,1,last_positive_month
+Airport_A,식음료업,retained,2021-03,2,last_positive_month
+Airport_A,식음료업,retained,2022-02,1,last_positive_month
+Airport_A,식음료업,retained,2022-05,19,last_positive_month
+Airport_A,판매업,baseline_only_positive,2018-07,1,last_positive_month
+Airport_A,판매업,baseline_only_positive,2018-10,1,last_positive_month
+Airport_A,판매업,baseline_only_positive,2019-07,1,last_positive_month
+Airport_A,판매업,post_only_positive,2022-05,2,last_positive_month
+Airport_A,판매업,retained,2020-11,1,last_positive_month
+Airport_A,판매업,retained,2021-01,1,last_positive_month
+Airport_A,판매업,retained,2022-05,5,last_positive_month
+Airport_B,면세점업,baseline_only_positive,2018-02,1,last_positive_month
+Airport_B,면세점업,baseline_only_positive,2018-05,1,last_positive_month
+Airport_B,면세점업,baseline_only_positive,2019-12,2,last_positive_month
+Airport_B,면세점업,post_only_positive,2022-05,1,last_positive_month
+Airport_B,면세점업,retained,2020-03,1,last_positive_month
+Airport_B,면세점업,retained,2022-05,1,last_positive_month
+Airport_B,식음료업,baseline_only_positive,2018-03,2,last_positive_month
+Airport_B,식음료업,baseline_only_positive,2018-06,1,last_positive_month
+Airport_B,식음료업,baseline_only_positive,2018-08,1,last_positive_month
+Airport_B,식음료업,baseline_only_positive,2018-09,1,last_positive_month
+Airport_B,식음료업,baseline_only_positive,2018-10,1,last_positive_month
+Airport_B,식음료업,baseline_only_positive,2018-11,2,last_positive_month
+Airport_B,식음료업,baseline_only_positive,2018-12,1,last_positive_month
+Airport_B,식음료업,baseline_only_positive,2019-03,2,last_positive_month
+Airport_B,식음료업,baseline_only_positive,2019-04,1,last_positive_month
+Airport_B,식음료업,baseline_only_positive,2019-08,2,last_positive_month
+Airport_B,식음료업,baseline_only_positive,2019-09,1,last_positive_month
+Airport_B,식음료업,baseline_only_positive,2019-10,1,last_positive_month
+Airport_B,식음료업,baseline_only_positive,2019-12,1,last_positive_month
+Airport_B,식음료업,post_only_positive,2020-02,1,last_positive_month
+Airport_B,식음료업,post_only_positive,2020-07,1,last_positive_month
+Airport_B,식음료업,post_only_positive,2020-12,1,last_positive_month
+Airport_B,식음료업,post_only_positive,2021-01,1,last_positive_month
+Airport_B,식음료업,post_only_positive,2021-12,1,last_positive_month
+Airport_B,식음료업,post_only_positive,2022-05,16,last_positive_month
+Airport_B,식음료업,retained,2020-01,1,last_positive_month
+Airport_B,식음료업,retained,2020-02,1,last_positive_month
+Airport_B,식음료업,retained,2020-03,2,last_positive_month
+Airport_B,식음료업,retained,2020-06,2,last_positive_month
+Airport_B,식음료업,retained,2020-07,1,last_positive_month
+Airport_B,식음료업,retained,2020-08,2,last_positive_month
+Airport_B,식음료업,retained,2020-09,1,last_positive_month
+Airport_B,식음료업,retained,2020-12,2,last_positive_month
+Airport_B,식음료업,retained,2021-01,1,last_positive_month
+Airport_B,식음료업,retained,2021-11,1,last_positive_month
+Airport_B,식음료업,retained,2022-05,6,last_positive_month
+Airport_B,판매업,baseline_only_positive,2018-03,5,last_positive_month
+Airport_B,판매업,baseline_only_positive,2018-04,1,last_positive_month
+Airport_B,판매업,baseline_only_positive,2018-12,2,last_positive_month
+Airport_B,판매업,baseline_only_positive,2019-05,1,last_positive_month
+Airport_B,판매업,baseline_only_positive,2019-07,1,last_positive_month
+Airport_B,판매업,baseline_only_positive,2019-10,2,last_positive_month
+Airport_B,판매업,baseline_only_positive,2019-12,1,last_positive_month
+Airport_B,판매업,post_only_positive,2021-06,1,last_positive_month
+Airport_B,판매업,post_only_positive,2021-09,1,last_positive_month
+Airport_B,판매업,post_only_positive,2021-11,1,last_positive_month
+Airport_B,판매업,post_only_positive,2022-05,8,last_positive_month
+Airport_B,판매업,retained,2020-02,1,last_positive_month
+Airport_B,판매업,retained,2020-03,1,last_positive_month
+Airport_B,판매업,retained,2020-06,1,last_positive_month
+Airport_B,판매업,retained,2020-08,1,last_positive_month
+Airport_B,판매업,retained,2020-09,1,last_positive_month
+Airport_B,판매업,retained,2020-12,1,last_positive_month
+Airport_B,판매업,retained,2021-05,3,last_positive_month
+Airport_B,판매업,retained,2021-11,1,last_positive_month
+Airport_B,판매업,retained,2022-05,2,last_positive_month
+Airport_C,면세점업,baseline_only_positive,2019-02,1,last_positive_month
+Airport_C,면세점업,post_only_positive,2022-05,2,last_positive_month
+Airport_C,면세점업,retained,2021-12,1,last_positive_month
+Airport_C,면세점업,retained,2022-05,1,last_positive_month
+Airport_C,식음료업,baseline_only_positive,2018-11,1,last_positive_month
+Airport_C,식음료업,baseline_only_positive,2018-12,2,last_positive_month
+Airport_C,식음료업,baseline_only_positive,2019-02,2,last_positive_month
+Airport_C,식음료업,baseline_only_positive,2019-09,1,last_positive_month
+Airport_C,식음료업,baseline_only_positive,2019-10,1,last_positive_month
+Airport_C,식음료업,post_only_positive,2022-05,8,last_positive_month
+Airport_C,식음료업,retained,2020-02,1,last_positive_month
+Airport_C,식음료업,retained,2020-03,7,last_positive_month
+Airport_C,식음료업,retained,2020-04,2,last_positive_month
+Airport_C,식음료업,retained,2020-07,1,last_positive_month
+Airport_C,식음료업,retained,2020-10,2,last_positive_month
+Airport_C,식음료업,retained,2021-01,2,last_positive_month
+Airport_C,식음료업,retained,2021-11,2,last_positive_month
+Airport_C,식음료업,retained,2021-12,1,last_positive_month
+Airport_C,식음료업,retained,2022-05,5,last_positive_month
+Airport_C,판매업,baseline_only_positive,2019-09,1,last_positive_month
+Airport_C,판매업,baseline_only_positive,2019-10,1,last_positive_month
+Airport_C,판매업,baseline_only_positive,2019-11,1,last_positive_month
+Airport_C,판매업,post_only_positive,2022-05,3,last_positive_month
+Airport_C,판매업,retained,2020-04,2,last_positive_month
+Airport_C,판매업,retained,2020-11,1,last_positive_month
+Airport_C,판매업,retained,2022-05,2,last_positive_month
+All airports,면세점업,baseline_only_positive,2018-02,1,last_positive_month
+All airports,면세점업,baseline_only_positive,2018-04,1,last_positive_month
+All airports,면세점업,baseline_only_positive,2018-05,1,last_positive_month
+All airports,면세점업,baseline_only_positive,2019-02,1,last_positive_month
+All airports,면세점업,baseline_only_positive,2019-12,2,last_positive_month
+All airports,면세점업,post_only_positive,2021-12,1,last_positive_month
+All airports,면세점업,post_only_positive,2022-05,4,last_positive_month
+All airports,면세점업,retained,2020-03,2,last_positive_month
+All airports,면세점업,retained,2021-12,2,last_positive_month
+All airports,면세점업,retained,2022-05,3,last_positive_month
+All airports,식음료업,baseline_only_positive,2018-01,1,last_positive_month
+All airports,식음료업,baseline_only_positive,2018-02,1,last_positive_month
+All airports,식음료업,baseline_only_positive,2018-03,3,last_positive_month
+All airports,식음료업,baseline_only_positive,2018-05,1,last_positive_month
+All airports,식음료업,baseline_only_positive,2018-06,2,last_positive_month
+All airports,식음료업,baseline_only_positive,2018-08,1,last_positive_month
+All airports,식음료업,baseline_only_positive,2018-09,2,last_positive_month
+All airports,식음료업,baseline_only_positive,2018-10,1,last_positive_month
+All airports,식음료업,baseline_only_positive,2018-11,3,last_positive_month
+All airports,식음료업,baseline_only_positive,2018-12,4,last_positive_month
+All airports,식음료업,baseline_only_positive,2019-01,3,last_positive_month
+All airports,식음료업,baseline_only_positive,2019-02,2,last_positive_month
+All airports,식음료업,baseline_only_positive,2019-03,3,last_positive_month
+All airports,식음료업,baseline_only_positive,2019-04,2,last_positive_month
+All airports,식음료업,baseline_only_positive,2019-05,1,last_positive_month
+All airports,식음료업,baseline_only_positive,2019-08,2,last_positive_month
+All airports,식음료업,baseline_only_positive,2019-09,2,last_positive_month
+All airports,식음료업,baseline_only_positive,2019-10,2,last_positive_month
+All airports,식음료업,baseline_only_positive,2019-11,1,last_positive_month
+All airports,식음료업,baseline_only_positive,2019-12,2,last_positive_month
+All airports,식음료업,post_only_positive,2020-02,1,last_positive_month
+All airports,식음료업,post_only_positive,2020-07,1,last_positive_month
+All airports,식음료업,post_only_positive,2020-12,1,last_positive_month
+All airports,식음료업,post_only_positive,2021-01,2,last_positive_month
+All airports,식음료업,post_only_positive,2021-03,2,last_positive_month
+All airports,식음료업,post_only_positive,2021-12,1,last_positive_month
+All airports,식음료업,post_only_positive,2022-03,1,last_positive_month
+All airports,식음료업,post_only_positive,2022-05,34,last_positive_month
+All airports,식음료업,retained,2020-01,1,last_positive_month
+All airports,식음료업,retained,2020-02,2,last_positive_month
+All airports,식음료업,retained,2020-03,16,last_positive_month
+All airports,식음료업,retained,2020-04,2,last_positive_month
+All airports,식음료업,retained,2020-05,3,last_positive_month
+All airports,식음료업,retained,2020-06,2,last_positive_month
+All airports,식음료업,retained,2020-07,5,last_positive_month
+All airports,식음료업,retained,2020-08,2,last_positive_month
+All airports,식음료업,retained,2020-09,1,last_positive_month
+All airports,식음료업,retained,2020-10,2,last_positive_month
+All airports,식음료업,retained,2020-11,2,last_positive_month
+All airports,식음료업,retained,2020-12,2,last_positive_month
+All airports,식음료업,retained,2021-01,4,last_positive_month
+All airports,식음료업,retained,2021-02,1,last_positive_month
+All airports,식음료업,retained,2021-03,2,last_positive_month
+All airports,식음료업,retained,2021-11,3,last_positive_month
+All airports,식음료업,retained,2021-12,1,last_positive_month
+All airports,식음료업,retained,2022-02,1,last_positive_month
+All airports,식음료업,retained,2022-05,30,last_positive_month
+All airports,판매업,baseline_only_positive,2018-03,5,last_positive_month
+All airports,판매업,baseline_only_positive,2018-04,1,last_positive_month
+All airports,판매업,baseline_only_positive,2018-07,1,last_positive_month
+All airports,판매업,baseline_only_positive,2018-10,1,last_positive_month
+All airports,판매업,baseline_only_positive,2018-12,2,last_positive_month
+All airports,판매업,baseline_only_positive,2019-05,1,last_positive_month
+All airports,판매업,baseline_only_positive,2019-07,2,last_positive_month
+All airports,판매업,baseline_only_positive,2019-09,1,last_positive_month
+All airports,판매업,baseline_only_positive,2019-10,3,last_positive_month
+All airports,판매업,baseline_only_positive,2019-11,1,last_positive_month
+All airports,판매업,baseline_only_positive,2019-12,1,last_positive_month
+All airports,판매업,post_only_positive,2021-06,1,last_positive_month
+All airports,판매업,post_only_positive,2021-09,1,last_positive_month
+All airports,판매업,post_only_positive,2021-11,1,last_positive_month
+All airports,판매업,post_only_positive,2022-05,13,last_positive_month
+All airports,판매업,retained,2020-02,1,last_positive_month
+All airports,판매업,retained,2020-03,1,last_positive_month
+All airports,판매업,retained,2020-04,2,last_positive_month
+All airports,판매업,retained,2020-06,1,last_positive_month
+All airports,판매업,retained,2020-08,1,last_positive_month
+All airports,판매업,retained,2020-09,1,last_positive_month
+All airports,판매업,retained,2020-11,2,last_positive_month
+All airports,판매업,retained,2020-12,1,last_positive_month
+All airports,판매업,retained,2021-01,1,last_positive_month
+All airports,판매업,retained,2021-05,3,last_positive_month
+All airports,판매업,retained,2021-11,1,last_positive_month
+All airports,판매업,retained,2022-05,9,last_positive_month

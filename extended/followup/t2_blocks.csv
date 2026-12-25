@@ -1,0 +1,10 @@
+﻿category,block,blocks,pass_ws,pass_fixed
+Duty-free,quarter,10,0,0
+Duty-free,half_year,5,0,0
+Duty-free,calendar_year,3,0,0
+F&B,quarter,10,10,4
+F&B,half_year,5,5,2
+F&B,calendar_year,3,3,2
+Retail,quarter,10,10,9
+Retail,half_year,5,5,5
+Retail,calendar_year,3,3,3

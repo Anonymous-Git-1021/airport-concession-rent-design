@@ -1,0 +1,49 @@
+﻿sample,industry,denominator_floor,exposure_symmetric,exposure_downside_only,months_affected,interpretation
+Original POS sample,Duty-free,0.0,52894.49449550385,52894.49449550385,0,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Duty-free,0.005,22887.888279146733,22887.888279146733,11,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Duty-free,0.01,7032.283048400487,7032.283048400487,19,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Duty-free,0.025,1338.813880325202,1338.813880325202,24,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Duty-free,0.05,336.54386254732725,336.54386254732725,27,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Duty-free,0.1,75.85420737491353,75.85420737491353,27,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Duty-free,0.2,15.336965995603174,15.336965995603174,27,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Duty-free,0.3,5.301352278787447,5.301352278787447,28,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Food and beverage,0.0,1.0318896186756736,1.0318896186756736,0,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Food and beverage,0.005,1.0318896186756736,1.0318896186756736,0,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Food and beverage,0.01,1.0318896186756736,1.0318896186756736,0,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Food and beverage,0.025,1.0318896186756736,1.0318896186756736,0,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Food and beverage,0.05,1.0318896186756736,1.0318896186756736,0,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Food and beverage,0.1,1.0318896186756736,1.0318896186756736,0,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Food and beverage,0.2,1.0318896186756736,1.0318896186756736,0,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Food and beverage,0.3,0.9610406397035064,0.9610406397035064,2,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Retail,0.0,0.7911556873270749,0.7865703046573626,0,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Retail,0.005,0.7911556873270749,0.7865703046573626,0,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Retail,0.01,0.7911556873270749,0.7865703046573626,0,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Retail,0.025,0.7911556873270749,0.7865703046573626,0,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Retail,0.05,0.7911556873270749,0.7865703046573626,0,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Retail,0.1,0.7911556873270749,0.7865703046573626,0,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Retail,0.2,0.7871677861821724,0.7825824035124601,1,Numerical diagnostic only; not used in main feasibility maps
+Original POS sample,Retail,0.3,0.42318311185267043,0.41859772918295807,1,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Duty-free,0.0,32993.134220183165,32993.134220183165,0,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Duty-free,0.005,22130.637078019558,22130.637078019558,11,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Duty-free,0.01,6944.261338885268,6944.261338885268,19,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Duty-free,0.025,1314.1529989894836,1314.1529989894836,22,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Duty-free,0.05,336.5245930693911,336.5245930693911,27,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Duty-free,0.1,75.83493789697727,75.83493789697727,27,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Duty-free,0.2,15.317696517666919,15.317696517666919,27,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Duty-free,0.3,5.298614996225924,5.298614996225924,28,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Food and beverage,0.0,0.9615321074615946,0.9615293798404139,0,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Food and beverage,0.005,0.9615321074615946,0.9615293798404139,0,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Food and beverage,0.01,0.9615321074615946,0.9615293798404139,0,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Food and beverage,0.025,0.9615321074615946,0.9615293798404139,0,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Food and beverage,0.05,0.9615321074615946,0.9615293798404139,0,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Food and beverage,0.1,0.9615321074615946,0.9615293798404139,0,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Food and beverage,0.2,0.9615321074615946,0.9615293798404139,0,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Food and beverage,0.3,0.8825841904766946,0.8825814628555139,2,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Retail,0.0,0.7430036408106918,0.73812342904376,0,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Retail,0.005,0.7430036408106918,0.73812342904376,0,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Retail,0.01,0.7430036408106918,0.73812342904376,0,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Retail,0.025,0.7430036408106918,0.73812342904376,0,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Retail,0.05,0.7430036408106918,0.73812342904376,0,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Retail,0.1,0.7430036408106918,0.73812342904376,0,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Retail,0.2,0.7430036408106918,0.73812342904376,0,Numerical diagnostic only; not used in main feasibility maps
+Passenger-matched sample,Retail,0.3,0.38027038860959084,0.37539017684265913,1,Numerical diagnostic only; not used in main feasibility maps

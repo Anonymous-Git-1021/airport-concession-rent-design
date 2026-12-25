@@ -1,0 +1,14 @@
+{
+  "reference_cap": 1.5,
+  "reference_floor": 0.8,
+  "original_observations": 3285,
+  "original_ids": 106,
+  "common_observations": 3285,
+  "common_ids": 106,
+  "weekly_rows": 21159,
+  "weekly_dates": 231,
+  "common_support_note": "Same positive store-month keys under original and both allocation scenarios; no imputed zeros.",
+  "inference_note": "Component-sum CR1 Bonferroni t rectangles per scenario; approximate sensitivity, not exact finite-sample confidence.",
+  "source": "POS and passenger panels",
+  "method": "Uniform daily allocation of weekly totals, with seven-day coverage assumed; endpoint alternative closes final week May31."
+}

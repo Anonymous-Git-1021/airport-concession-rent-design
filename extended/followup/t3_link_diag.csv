@@ -1,0 +1,13 @@
+﻿rule,category,chains_all,eligible,rows,median_baseline_months
+unlinked,Duty-free,18,7,209,20.0
+unlinked,F&B,168,82,2561,22.5
+unlinked,Retail,62,24,656,6.0
+gap<=3,Duty-free,18,7,209,20.0
+gap<=3,F&B,163,82,2600,23.0
+gap<=3,Retail,62,24,656,6.0
+gap<=12,Duty-free,18,7,209,20.0
+gap<=12,F&B,163,82,2600,23.0
+gap<=12,Retail,61,24,656,6.0
+gap<=36,Duty-free,18,7,209,20.0
+gap<=36,F&B,163,82,2600,23.0
+gap<=36,Retail,59,25,680,6.0

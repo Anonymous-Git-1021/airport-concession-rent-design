@@ -1,0 +1,72 @@
+
+## F. Airport-specific log FE paths (targets c=1.5, h=0.8)
+  airport  category  IDs  months  K_ws  K_fixed  K_sales  K_pax  x_mean  x_min  H_star
+Airport_A Duty-free    3      16     1        1        0      1  0.0819 0.0016     NaN
+Airport_A       F&B   37      29    25       23       17     20  0.8615 0.3619  4.0000
+Airport_A    Retail    7      29    27       26       18     18  0.8892 0.4922  2.0000
+Airport_B Duty-free    2      29    17       13       11      1  0.6016 0.0213 19.0000
+Airport_B       F&B   17      29    23       17        8      2  0.6922 0.3157  6.0000
+Airport_B    Retail   11      29    24       20       16      4  0.8334 0.3105  6.0000
+Airport_C Duty-free    2      23     1        0        0      1  0.0461 0.0012     NaN
+Airport_C       F&B   22      29     1        1        0      0  0.2533 0.0638     NaN
+Airport_C    Retail    5      29    25       21       13     14  0.7684 0.0233  6.0000
+
+bootstrap: 999 draws of store IDs ...
+
+## G1. Pointwise percentile intervals (H_star=30 means no window length passes)
+category     statistic    p2.5  median   p97.5  draws
+     F&B          K_ws 14.0000 23.0000 25.0000    999
+     F&B         K_pax  1.0000  4.0000 20.0000    999
+     F&B gain_vs_fixed  4.0000  8.0000 11.0000    999
+     F&B        H_star  5.0000  7.0000 29.0000    999
+  Retail          K_ws 21.0000 25.0000 28.0000    999
+  Retail         K_pax  5.0000 16.0000 21.0000    999
+  Retail gain_vs_fixed  0.0000  3.0000  6.0000    999
+  Retail        H_star  3.0000  5.0000 13.0000    999
+
+## G2. Share of draws in which every window of length >= H passes
+category   H<=3   H<=6   H<=7  H<=12  H<=29
+     F&B 0.0000 0.4505 0.6607 0.7277 0.9810
+  Retail 0.1121 0.8649 0.8809 0.9730 1.0000
+
+## H1. Share of store-months meeting both targets
+ category         form  IDs  store_months  share_months  share_rent_weighted
+Duty-free           ws    7            95        0.2842               0.0939
+Duty-free        fixed    7            95        0.2737               0.0683
+Duty-free sales_linked    7            95        0.2316               0.0303
+Duty-free    passenger    7            95        0.1684               0.0546
+      F&B           ws   76          1168        0.7414               0.8031
+      F&B        fixed   76          1168        0.6344               0.6682
+      F&B sales_linked   76          1168        0.4932               0.4958
+      F&B    passenger   76          1168        0.5420               0.5847
+   Retail           ws   23           390        0.8513               0.7412
+   Retail        fixed   23           390        0.7385               0.6514
+   Retail sales_linked   23           390        0.5744               0.4990
+   Retail    passenger   23           390        0.5308               0.5247
+
+## H2. Distribution across stores of the share of recorded months met
+ category         form    p25  median    p75  IDs_all_months
+Duty-free           ws 0.0732  0.1250 0.3333          0.0000
+Duty-free        fixed 0.0495  0.1250 0.3333          0.0000
+Duty-free sales_linked 0.0000  0.0000 0.0625          0.0000
+Duty-free    passenger 0.0217  0.0556 0.2292          0.0000
+      F&B           ws 0.3333  0.6667 0.8621          0.1053
+      F&B        fixed 0.3333  0.5000 0.7328          0.0526
+      F&B sales_linked 0.2478  0.3333 0.5567          0.0395
+      F&B    passenger 0.3333  0.3614 0.6638          0.0000
+   Retail           ws 0.5278  0.8276 0.9361          0.1304
+   Retail        fixed 0.4741  0.6897 0.8103          0.0435
+   Retail sales_linked 0.2917  0.5000 0.6552          0.0000
+   Retail    passenger 0.2917  0.4167 0.6319          0.0000
+
+## H3. Store-level calendar settlement blocks (recorded months)
+ category      block  store_blocks  share_ws  share_fixed
+Duty-free    quarter            33    0.2121       0.2121
+      F&B    quarter           412    0.8058       0.6481
+   Retail    quarter           137    0.9124       0.7956
+Duty-free  half_year            21    0.1905       0.1905
+      F&B  half_year           226    0.7788       0.6195
+   Retail  half_year            71    0.9155       0.7324
+Duty-free year_block            14    0.1429       0.1429
+      F&B year_block           146    0.7329       0.6027
+   Retail year_block            44    0.9091       0.7500

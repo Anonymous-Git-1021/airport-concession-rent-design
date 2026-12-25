@@ -1,0 +1,10 @@
+﻿status,industry,observations,stores
+route_not_identified,면세점업,0,0
+route_not_identified,식음료업,97,6
+route_not_identified,판매업,20,1
+zero_reported_traffic,면세점업,1,1
+zero_reported_traffic,식음료업,21,5
+zero_reported_traffic,판매업,2,1
+positive_traffic,면세점업,208,7
+positive_traffic,식음료업,2443,76
+positive_traffic,판매업,634,23

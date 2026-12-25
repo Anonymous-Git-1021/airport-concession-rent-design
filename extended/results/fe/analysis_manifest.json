@@ -1,0 +1,18 @@
+{
+  "bootstrap_repetitions": 4999,
+  "bootstrap_scope": "one-way store WCR only, separate sensitivity",
+  "two_way_covariance": "store + year-month - intersection, full-rank CR1",
+  "t_df": "minimum(store clusters, year-month clusters)-1",
+  "path_bands": "Bonferroni over all 87 monthly sales coefficients within each sample; Vplus=Vstore+Vyearmonth",
+  "no_imputation": true,
+  "PPML_negative_values": "excluded, not set to zero",
+  "PPML_sample_support": "zero-only ID FE and singleton exclusions and LP separation audit reported",
+  "checks_all_passed": true,
+  "numpy_version": "2.4.6",
+  "pandas_version": "3.0.3",
+  "input_sha256": {
+    "data/panel/store_month_panel.csv": "a58ecf4ee23cd1f4ec7737c77f201258a00b933ea3deabe9626ad193b0ff84d5",
+    "data/panel/regression_sample.csv": "9e7045df1818fc0e469676326585e3fbb64685c921619e9819417275cba7f563",
+    "data/traffic/matched_positive_analysis_sample.csv": "94916b3acf19aac7ddfbd80d265c65bdc3ade6935ec81f4e6f5cc8d1bbd9816f"
+  }
+}

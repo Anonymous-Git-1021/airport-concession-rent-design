@@ -1,0 +1,37 @@
+﻿manuscript_item,selection,output_files,scripts
+Table 1,Four samples with all airports pooled,results/sample/sample_flow_by_airport_category.csv,src/sample.py; src/tables.py
+Table 2,Mutually exclusive selection groups and column sums,results/selection/selection_counts_by_category.csv,src/selection.py; src/tables.py
+Table 3,Original log FE by year and outcome,results/fe/all_annual_estimates.csv,src/estimation.py; src/tables.py
+Table 4,Five matched outcomes in January to May 2022,results/fe/all_annual_estimates.csv,src/estimation.py; src/tables.py
+Table 5,Week-start allocation with Holm adjustment within the six planned comparisons,results/monthly/annual_estimates.csv; checks/holm_six.csv,src/monthly.py; src/holm.py; src/tables.py
+Table 6,Annual original-sample support and net sales coverage in duty-free,results/sample/category_year_support_coverage.csv,src/sample.py; src/tables.py
+Table 7,Retained and December cohorts under three denominator rules,results/zero/key_2022_results.csv,src/zero_sales.py; src/tables.py
+Table 8,Counts of compatible months for each illustrated pair of targets,results/fe/all_monthly_simultaneous_bands.csv; results/uncertainty/feasibility_uncertainty_grid.csv,src/estimation.py; src/uncertainty.py; src/tables.py
+Table 9,"Lowest matched monthly index, binding month and implied boundaries",results/fe/all_monthly_simultaneous_bands.csv,src/estimation.py; src/tables.py
+Table 10,"Two allocations and five payment tests, matched support",results/monthly/monthly_contract_paths.csv; checks/monthly_counts.csv,src/monthly.py; src/tables.py
+Table B1,Baseline balance variables for retained and baseline-only histories,results/selection/baseline_balance_numeric.csv,src/selection.py; src/tables.py
+Table B2,Original duty-free estimates and six alternatives,results/selection/reestimated_sample_sensitivity.csv,src/selection.py; src/tables.py
+Table B3,Duty-free leave-one-out range and number of fits,results/selection/dutyfree_leave_one_out_summary.csv,src/selection.py; src/tables.py
+Table C1,Inverse-index diagnostics at three lower limits,results/fe/all_monthly_simultaneous_bands.csv,src/estimation.py; src/tables.py
+Table C2,Sampling-sensitivity envelopes for original inverse-index diagnostic. sample=original; epsilon=0 and 0.1,results/uncertainty/diagnostic_uncertainty.csv,src/uncertainty.py; src/tables.py
+Table D1,"Sample flow by airport and concession category. airport in Airport_A,Airport_C,Airport_B; four sample stages",results/sample/sample_flow_by_airport_category.csv,src/sample.py; src/tables.py
+Table D2,Annual support and extract-sales coverage of original log sample. airport=All airports; stage all_recorded and original_prepost_log; 2018–2022,results/sample/category_year_support_coverage.csv,src/sample.py; src/tables.py
+Table D3,Alternative January–May 2022 recovery indices. airport=All airports; period=2022_Jan_May; both aggregate definitions,results/sample/aggregate_period_recovery_indices.csv,src/sample.py; src/tables.py
+Table D4,"Strictly balanced 53-month positive-panel estimates. F&B and Retail, 2020–2022, sales/transactions/average_ticket",results/sample/strict_balanced_log_FE_point_estimates.csv,src/sample.py; src/tables.py
+Table D5,"Sales coefficients under alternative estimands and zero handling. Original log sales; PPML original_positive,retained_IDs_observed_nonnegative,all_observed_nonnegative",results/fe/all_annual_estimates.csv; results/fe/all_ppml_estimates.csv,src/estimation.py; src/tables.py
+Table D6,Retail relative to F&B original sample. comparison=Retail minus F&B; three outcomes and three years,results/fe/original_annual_contrasts.csv,src/estimation.py; src/tables.py
+Table D7,Retail relative to F&B matched sample. comparison=Retail minus F&B; three outcomes and three years,results/fe/passenger_matched_annual_contrasts.csv,src/estimation.py; src/tables.py
+Table D8,CPI-adjusted January–May 2022 average-ticket indices. period=2022; outcome=ticket; original and matched,results/prices/cpi_sensitivity_summary.csv,src/prices.py; src/tables.py
+Table D9,Propagated monthly uncertainty at illustrative targets. c=1.5; h=0.8; both samples and all categories,results/uncertainty/feasibility_uncertainty_selected.csv,src/uncertainty.py; src/tables.py
+Table D10,Audit of recorded annual rent. airport=All airports; first_annual_rent; equal_ID_linear_interpolation,results/sample/rent_monthly_field_audit.csv; results/sample/rent_baseline_quantile_sensitivity.csv,src/sample.py; src/tables.py
+Table E1,"Six timing and eligibility variants, group counts and monthly paths",results/monthly/sample_flow.csv; results/monthly/monthly_contract_paths.csv,src/monthly.py; src/tables.py
+Table E2,Uncertainty in passenger-linked monthly counts,results/monthly/monthly_contract_paths.csv; checks/monthly_counts.csv,src/monthly.py; src/tables.py
+Table E3,"Support, terminal and other gaps and negative recorded sales",results/zero/cohort_and_missingness_audit.csv,src/zero_sales.py; src/tables.py
+Table E4,Fourteen extra histories by category and Eq. (E8) with two denominator rules,checks/cohort_14_sensitivity.csv; results/zero/key_2022_results.csv,src/zero_sales.py; src/tables.py
+Table E5,Calendar-day allocation with six-test Holm adjustment,results/monthly/annual_estimates.csv; checks/holm_six.csv,src/monthly.py; src/tables.py
+Section 5.4,"Original retail ticket relative to the baseline, distinct from D6",results/fe/all_annual_estimates.csv; checks/retail_ticket_vs_baseline.csv,src/estimation.py; src/tables.py
+Figure 1,F&B feasibility map,results/maps/feasibility_map_grid.csv; results/maps/path_summaries.csv; figures/Figure_1_food_beverage.png,src/frontiers.py; src/figures.py
+Figure 2,Retail feasibility map,results/maps/feasibility_map_grid.csv; results/maps/path_summaries.csv; figures/Figure_2_retail.png,src/frontiers.py; src/figures.py
+Figure 3,Duty-free feasibility map,results/maps/feasibility_map_grid.csv; results/maps/path_summaries.csv; figures/Figure_3_duty_free.png,src/frontiers.py; src/figures.py
+Figure 4,All three categories payment-floor frontiers,results/maps/full_path_frontiers.csv; results/maps/path_summaries.csv; figures/Figure_4_frontiers.png,src/frontiers.py; src/figures.py
+Figure 5,All-month payment-floor boundaries with sampling sensitivity. sample=passenger_matched; plus_bonf_lower and plus_bonf_upper; cap1–3,results/fe/all_monthly_simultaneous_bands.csv; figures/Figure_5_uncertainty.png,src/figure_bands.py

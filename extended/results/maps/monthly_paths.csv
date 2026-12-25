@@ -1,0 +1,175 @@
+﻿sample,industry,period,sales_stress_index
+Original POS sample,Duty-free,2020-01,0.46775302948300707
+Original POS sample,Duty-free,2020-02,0.22790423540366064
+Original POS sample,Duty-free,2020-03,0.033638855317519145
+Original POS sample,Duty-free,2020-04,0.013683889847845328
+Original POS sample,Duty-free,2020-05,0.024623582150595708
+Original POS sample,Duty-free,2020-06,0.03485017147844327
+Original POS sample,Duty-free,2020-07,0.021707971524294104
+Original POS sample,Duty-free,2020-08,0.03601118371132508
+Original POS sample,Duty-free,2020-09,0.024089976965796567
+Original POS sample,Duty-free,2020-10,0.0038412919511447504
+Original POS sample,Duty-free,2020-11,0.007954989661099116
+Original POS sample,Duty-free,2020-12,0.004244966075051176
+Original POS sample,Duty-free,2021-01,0.0050514298266808285
+Original POS sample,Duty-free,2021-02,0.0057128523744364
+Original POS sample,Duty-free,2021-03,0.007159113314725357
+Original POS sample,Duty-free,2021-04,0.0013653323072609653
+Original POS sample,Duty-free,2021-05,0.014001485841970779
+Original POS sample,Duty-free,2021-06,0.007448604139294954
+Original POS sample,Duty-free,2021-07,0.005509145303517116
+Original POS sample,Duty-free,2021-08,0.006217372228693295
+Original POS sample,Duty-free,2021-09,0.005678721680363109
+Original POS sample,Duty-free,2021-10,0.0030136806336580686
+Original POS sample,Duty-free,2021-11,0.0032777789372117998
+Original POS sample,Duty-free,2021-12,0.003470617156518708
+Original POS sample,Duty-free,2022-01,0.003948174944589939
+Original POS sample,Duty-free,2022-02,0.004253495620529246
+Original POS sample,Duty-free,2022-03,0.0034278070662211078
+Original POS sample,Duty-free,2022-04,0.0031512636798506585
+Original POS sample,Duty-free,2022-05,0.00402755609838813
+Original POS sample,Food and beverage,2020-01,0.9783864771893053
+Original POS sample,Food and beverage,2020-02,0.6240203121618023
+Original POS sample,Food and beverage,2020-03,0.29906716109599424
+Original POS sample,Food and beverage,2020-04,0.26812895184204083
+Original POS sample,Food and beverage,2020-05,0.5018072872432128
+Original POS sample,Food and beverage,2020-06,0.7310163370143506
+Original POS sample,Food and beverage,2020-07,0.4867848069737758
+Original POS sample,Food and beverage,2020-08,0.8029781440245457
+Original POS sample,Food and beverage,2020-09,0.49003585272925276
+Original POS sample,Food and beverage,2020-10,0.596460699165591
+Original POS sample,Food and beverage,2020-11,0.7820487047157172
+Original POS sample,Food and beverage,2020-12,0.30534505690537783
+Original POS sample,Food and beverage,2021-01,0.3498308788597609
+Original POS sample,Food and beverage,2021-02,0.7416694491425064
+Original POS sample,Food and beverage,2021-03,0.9345703953294141
+Original POS sample,Food and beverage,2021-04,0.5987866457385849
+Original POS sample,Food and beverage,2021-05,0.9749245133719391
+Original POS sample,Food and beverage,2021-06,0.7468774095432188
+Original POS sample,Food and beverage,2021-07,0.5436005565002551
+Original POS sample,Food and beverage,2021-08,0.7277974285672181
+Original POS sample,Food and beverage,2021-09,0.5784408490429195
+Original POS sample,Food and beverage,2021-10,0.6910855011081426
+Original POS sample,Food and beverage,2021-11,0.6765975156183631
+Original POS sample,Food and beverage,2021-12,0.509721983598085
+Original POS sample,Food and beverage,2022-01,0.8750786961554409
+Original POS sample,Food and beverage,2022-02,0.7538736367447376
+Original POS sample,Food and beverage,2022-03,0.6802141857882077
+Original POS sample,Food and beverage,2022-04,0.6431535757686084
+Original POS sample,Food and beverage,2022-05,0.968408753730554
+Original POS sample,Retail,2020-01,1.2525377491599141
+Original POS sample,Retail,2020-02,0.8250038798125083
+Original POS sample,Retail,2020-03,0.49190380872267275
+Original POS sample,Retail,2020-04,0.19942445650635865
+Original POS sample,Retail,2020-05,0.6383828179979387
+Original POS sample,Retail,2020-06,0.9054281426396756
+Original POS sample,Retail,2020-07,0.6571597602126805
+Original POS sample,Retail,2020-08,0.9453333742297801
+Original POS sample,Retail,2020-09,0.5612541887274534
+Original POS sample,Retail,2020-10,0.815415461783737
+Original POS sample,Retail,2020-11,0.998624371007063
+Original POS sample,Retail,2020-12,0.4922412891930491
+Original POS sample,Retail,2021-01,0.42646447118670155
+Original POS sample,Retail,2021-02,0.8676294002978603
+Original POS sample,Retail,2021-03,1.1156978690688701
+Original POS sample,Retail,2021-04,0.7430261968408549
+Original POS sample,Retail,2021-05,0.5075331850977858
+Original POS sample,Retail,2021-06,0.9427541608423039
+Original POS sample,Retail,2021-07,0.7124870911226554
+Original POS sample,Retail,2021-08,0.9955516644838059
+Original POS sample,Retail,2021-09,0.8114146315848147
+Original POS sample,Retail,2021-10,0.9373093739903468
+Original POS sample,Retail,2021-11,1.2039003965344774
+Original POS sample,Retail,2021-12,0.785087179968003
+Original POS sample,Retail,2022-01,1.1368378982128096
+Original POS sample,Retail,2022-02,1.0045937622355978
+Original POS sample,Retail,2022-03,0.9060389620519186
+Original POS sample,Retail,2022-04,0.8241576491787905
+Original POS sample,Retail,2022-05,1.2436282258958324
+Passenger-matched sample,Duty-free,2020-01,0.47563613813126926
+Passenger-matched sample,Duty-free,2020-02,0.2316802114667231
+Passenger-matched sample,Duty-free,2020-03,0.03405628989774945
+Passenger-matched sample,Duty-free,2020-04,0.015052012548741243
+Passenger-matched sample,Duty-free,2020-05,0.02734358806315922
+Passenger-matched sample,Duty-free,2020-06,0.038294723824949216
+Passenger-matched sample,Duty-free,2020-07,0.02393650368166607
+Passenger-matched sample,Duty-free,2020-08,0.03984040859273273
+Passenger-matched sample,Duty-free,2020-09,0.026448555103758018
+Passenger-matched sample,Duty-free,2020-10,0.004028769860498971
+Passenger-matched sample,Duty-free,2020-11,0.008518334891472745
+Passenger-matched sample,Duty-free,2020-12,0.004534937883155821
+Passenger-matched sample,Duty-free,2021-01,0.005393779159990254
+Passenger-matched sample,Duty-free,2021-02,0.006098319131607318
+Passenger-matched sample,Duty-free,2021-03,0.0076108990755067085
+Passenger-matched sample,Duty-free,2021-04,0.004726551449257923
+Passenger-matched sample,Duty-free,2021-05,0.01457459930033764
+Passenger-matched sample,Duty-free,2021-06,0.007672327707440386
+Passenger-matched sample,Duty-free,2021-07,0.005694346977069837
+Passenger-matched sample,Duty-free,2021-08,0.006447798897648833
+Passenger-matched sample,Duty-free,2021-09,0.005844325266639661
+Passenger-matched sample,Duty-free,2021-10,0.003036692421272545
+Passenger-matched sample,Duty-free,2021-11,0.003372121279179368
+Passenger-matched sample,Duty-free,2021-12,0.003562150491994835
+Passenger-matched sample,Duty-free,2022-01,0.0041760362668959985
+Passenger-matched sample,Duty-free,2022-02,0.0044977174878666785
+Passenger-matched sample,Duty-free,2022-03,0.0036097916253128234
+Passenger-matched sample,Duty-free,2022-04,0.0033501833500266683
+Passenger-matched sample,Duty-free,2022-05,0.004322596504347672
+Passenger-matched sample,Food and beverage,2020-01,0.9846262414261154
+Passenger-matched sample,Food and beverage,2020-02,0.6215292477604554
+Passenger-matched sample,Food and beverage,2020-03,0.2890126032601114
+Passenger-matched sample,Food and beverage,2020-04,0.27251294762688294
+Passenger-matched sample,Food and beverage,2020-05,0.586272397997244
+Passenger-matched sample,Food and beverage,2020-06,0.8331754813101063
+Passenger-matched sample,Food and beverage,2020-07,0.560528876026442
+Passenger-matched sample,Food and beverage,2020-08,0.8533712523150762
+Passenger-matched sample,Food and beverage,2020-09,0.5246520023981797
+Passenger-matched sample,Food and beverage,2020-10,0.6154899322352412
+Passenger-matched sample,Food and beverage,2020-11,0.8486093222258069
+Passenger-matched sample,Food and beverage,2020-12,0.3067546684960704
+Passenger-matched sample,Food and beverage,2021-01,0.3597258243657928
+Passenger-matched sample,Food and beverage,2021-02,0.7561955141373011
+Passenger-matched sample,Food and beverage,2021-03,0.9691481740825783
+Passenger-matched sample,Food and beverage,2021-04,0.6137448766485708
+Passenger-matched sample,Food and beverage,2021-05,1.0088022259245477
+Passenger-matched sample,Food and beverage,2021-06,0.7647405477177064
+Passenger-matched sample,Food and beverage,2021-07,0.5585372416298511
+Passenger-matched sample,Food and beverage,2021-08,0.7502874377767572
+Passenger-matched sample,Food and beverage,2021-09,0.5917731999463645
+Passenger-matched sample,Food and beverage,2021-10,0.6922259937573968
+Passenger-matched sample,Food and beverage,2021-11,0.6910913918348455
+Passenger-matched sample,Food and beverage,2021-12,0.5195273609538997
+Passenger-matched sample,Food and beverage,2022-01,0.8920400198041981
+Passenger-matched sample,Food and beverage,2022-02,0.7682703861577012
+Passenger-matched sample,Food and beverage,2022-03,0.6903963492818654
+Passenger-matched sample,Food and beverage,2022-04,0.6590002183819287
+Passenger-matched sample,Food and beverage,2022-05,1.0017257649141404
+Passenger-matched sample,Retail,2020-01,1.2490809675575985
+Passenger-matched sample,Retail,2020-02,0.8177034986713481
+Passenger-matched sample,Retail,2020-03,0.4716326239013019
+Passenger-matched sample,Retail,2020-04,0.20018172418884864
+Passenger-matched sample,Retail,2020-05,0.6407861388301519
+Passenger-matched sample,Retail,2020-06,0.8951110797730851
+Passenger-matched sample,Retail,2020-07,0.651984188749977
+Passenger-matched sample,Retail,2020-08,0.933919354086962
+Passenger-matched sample,Retail,2020-09,0.5507564365589687
+Passenger-matched sample,Retail,2020-10,0.7938164466718676
+Passenger-matched sample,Retail,2020-11,0.994110475304438
+Passenger-matched sample,Retail,2020-12,0.48997207556576244
+Passenger-matched sample,Retail,2021-01,0.5077180971598737
+Passenger-matched sample,Retail,2021-02,0.8604795581593341
+Passenger-matched sample,Retail,2021-03,1.0980689097504073
+Passenger-matched sample,Retail,2021-04,0.7386766084797084
+Passenger-matched sample,Retail,2021-05,0.6498958023963329
+Passenger-matched sample,Retail,2021-06,0.9540456024157924
+Passenger-matched sample,Retail,2021-07,0.7235276383802877
+Passenger-matched sample,Retail,2021-08,1.0143476869047543
+Passenger-matched sample,Retail,2021-09,0.8204366545475894
+Passenger-matched sample,Retail,2021-10,0.9279080969518693
+Passenger-matched sample,Retail,2021-11,1.216837285983708
+Passenger-matched sample,Retail,2021-12,0.7914101493119393
+Passenger-matched sample,Retail,2022-01,1.1454179657074481
+Passenger-matched sample,Retail,2022-02,1.011892167364893
+Passenger-matched sample,Retail,2022-03,0.9088876689788523
+Passenger-matched sample,Retail,2022-04,0.8346255968185283
+Passenger-matched sample,Retail,2022-05,1.2714264563887212

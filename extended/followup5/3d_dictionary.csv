@@ -1,0 +1,6 @@
+﻿variable,definition,construction_or_source,interpretation_limit
+annual_rent,Recorded field labelled annual rent cost,년간임대비용; first nonmissing value within ID-month in original input order,Fixed component vs MAG vs expected total vs actual collection is UNVERIFIED. No observed contract type is inferred.
+monthly_rent,Monthly-equivalent reference rent,annual_rent / 12,"Accounting conversion, not observed invoice/payment timing."
+median_rent_sales_ratio / q75_rent_sales_ratio,Distribution of reference rent/sales ratios,Declared first/median rent rule and weighting,Different weighting/construction answers a different descriptive question; no profit interpretation.
+sample (current FE),Estimation sample namespace,original or passenger_matched,Original uses A IDs; matched uses S IDs. Visible ID strings across packages are not join keys.
+outcome (current FE),Log outcome or PPML sales outcome,"sales, transactions, avg_ticket; matched also passengers, intensity, pax_burden",PPML sales estimates a conditional level mean; log OLS estimates a conditional log index.

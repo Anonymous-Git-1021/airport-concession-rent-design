@@ -1,0 +1,13 @@
+﻿airport,industry,ids,store_months,missing_rent_rows,zero_rent_rows,negative_rent_rows,positive_rent_rows,ids_with_any_missing_rent,ids_with_any_zero_rent,ids_with_multiple_rent_values,baseline_ids_with_multiple_rent_values,maximum_distinct_rents
+Airport_A,면세점업,6,101,0,24,0,77,0,1,2,1,4
+Airport_A,식음료업,68,1789,11,16,0,1762,3,4,55,37,6
+Airport_A,판매업,13,345,1,25,0,319,1,1,9,6,6
+Airport_B,면세점업,7,117,0,2,0,115,0,1,5,3,5
+Airport_B,식음료업,61,930,12,0,0,918,7,0,37,13,5
+Airport_B,판매업,38,534,2,0,0,532,1,0,22,7,3
+Airport_C,면세점업,5,119,0,18,0,101,0,1,3,2,5
+Airport_C,식음료업,39,869,3,0,0,866,2,0,35,18,4
+Airport_C,판매업,11,208,0,18,0,190,0,1,9,3,4
+All airports,면세점업,18,337,0,44,0,293,0,3,10,6,5
+All airports,식음료업,168,3588,26,16,0,3546,12,4,127,68,6
+All airports,판매업,62,1087,3,43,0,1041,2,2,40,16,6

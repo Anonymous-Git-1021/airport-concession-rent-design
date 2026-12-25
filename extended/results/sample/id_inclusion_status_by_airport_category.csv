@@ -1,0 +1,43 @@
+﻿airport,industry,status,ids
+Airport_A,면세점업,baseline_only_positive,1
+Airport_A,면세점업,post_only_positive,2
+Airport_A,면세점업,retained,3
+Airport_A,식음료업,baseline_only_positive,15
+Airport_A,식음료업,post_only_positive,14
+Airport_A,식음료업,retained,39
+Airport_A,판매업,baseline_only_positive,3
+Airport_A,판매업,never_positive,1
+Airport_A,판매업,post_only_positive,2
+Airport_A,판매업,retained,7
+Airport_B,면세점업,baseline_only_positive,4
+Airport_B,면세점업,post_only_positive,1
+Airport_B,면세점업,retained,2
+Airport_B,식음료업,baseline_only_positive,17
+Airport_B,식음료업,never_positive,3
+Airport_B,식음료업,post_only_positive,21
+Airport_B,식음료업,retained,20
+Airport_B,판매업,baseline_only_positive,13
+Airport_B,판매업,never_positive,2
+Airport_B,판매업,post_only_positive,11
+Airport_B,판매업,retained,12
+Airport_C,면세점업,baseline_only_positive,1
+Airport_C,면세점업,post_only_positive,2
+Airport_C,면세점업,retained,2
+Airport_C,식음료업,baseline_only_positive,7
+Airport_C,식음료업,never_positive,1
+Airport_C,식음료업,post_only_positive,8
+Airport_C,식음료업,retained,23
+Airport_C,판매업,baseline_only_positive,3
+Airport_C,판매업,post_only_positive,3
+Airport_C,판매업,retained,5
+All airports,면세점업,baseline_only_positive,6
+All airports,면세점업,post_only_positive,5
+All airports,면세점업,retained,7
+All airports,식음료업,baseline_only_positive,39
+All airports,식음료업,never_positive,4
+All airports,식음료업,post_only_positive,43
+All airports,식음료업,retained,82
+All airports,판매업,baseline_only_positive,19
+All airports,판매업,never_positive,3
+All airports,판매업,post_only_positive,16
+All airports,판매업,retained,24

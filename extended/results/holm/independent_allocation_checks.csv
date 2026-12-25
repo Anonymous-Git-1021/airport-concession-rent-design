@@ -1,0 +1,4 @@
+method,rows,sales_max_difference,transactions_max_difference
+week_start,5012,0.0,0.0
+uniform_7day,5163,7.62939453125e-06,1.1641532182693481e-10
+lastweek_closes_may31,5072,7.62939453125e-06,1.1641532182693481e-10

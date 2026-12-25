@@ -1,0 +1,5 @@
+﻿type,Duty-free,F&B,Retail
+1 route with zero reported traffic,44,182,37
+2 interruption (store records resume),31,30,9
+3 after recorded lease end,77,434,110
+"4 after last record, within lease",4,463,158

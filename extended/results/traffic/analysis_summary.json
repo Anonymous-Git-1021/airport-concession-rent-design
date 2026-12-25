@@ -1,0 +1,15 @@
+{
+  "original_n": 3426,
+  "original_stores": 113,
+  "route_matched_n": 3309,
+  "route_matched_stores": 106,
+  "ambiguous_route_n": 117,
+  "zero_reported_passenger_n": 24,
+  "main_n": 3285,
+  "main_stores": 106,
+  "removed_after_postpre_recheck": 0,
+  "raw_ratio_n": 1252,
+  "post_rows_without_same_calendar_baseline": 425,
+  "max_alt_count_logcoef_change": 0.00026573726115453056,
+  "max_original_point_difference": 3.552713678800501e-15
+}

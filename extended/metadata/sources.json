@@ -1,0 +1,8 @@
+{
+  "pos_sha256": "5644ef6c86e139651292ff8890171bb1d660d280ba86ceb5e490e3ba300cabfc",
+  "pos_sheet": "Data",
+  "traffic_issues": 29,
+  "cpi_base": 2020,
+  "manuscript_sha256": "0a0f4d4a31894f4622af2204b3c28e32d097e2e5b713f00439bcd266b7191a2c",
+  "python": "3.12.16"
+}

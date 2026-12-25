@@ -1,0 +1,78 @@
+reproduction F&B: 23 (expected 23) PASS
+reproduction Retail: 25 (expected 25) PASS
+
+## 1. Compatible months by estimator
+                                 estimator  category  months  K_ws_MAG  K_fixed  K_sales   K_pax  x_mean  x_min
+                    log FE, matched (main) Duty-free      29         0        0        0  0.0000  0.0353 0.0030
+                    log FE, matched (main)       F&B      29        23       15        8  2.0000  0.6753 0.2725
+                    log FE, matched (main)    Retail      29        25       21       17 16.0000  0.8333 0.2002
+                             PPML, matched Duty-free      29         0        0        0  0.0000  0.2263 0.0086
+                             PPML, matched       F&B      29        25       20       12 18.0000  0.7708 0.3118
+                             PPML, matched    Retail      29        24       23       21 21.0000  1.0251 0.2854
+                          PPML, POS sample Duty-free      29         0        0        0     NaN  0.2217 0.0084
+                          PPML, POS sample       F&B      29        25       19       11     NaN  0.7629 0.3068
+                          PPML, POS sample    Retail      29        24       23       21     NaN  1.0218 0.2805
+        PPML, all IDs (negatives set to 0) Duty-free      29         0        0        0     NaN  0.2277 0.0278
+        PPML, all IDs (negatives set to 0)       F&B      29        25       18       14     NaN  0.7638 0.3081
+        PPML, all IDs (negatives set to 0)    Retail      29        25       23       21     NaN  1.0127 0.2946
+Ratio of sums, paired IDs (no season adj.) Duty-free      29        20       20       19     NaN  2.0198 0.0486
+Ratio of sums, paired IDs (no season adj.)       F&B      29        24       22       18     NaN  0.8256 0.3369
+Ratio of sums, paired IDs (no season adj.)    Retail      29        25       22       22     NaN  1.1042 0.3624
+
+## 2a. Cohort counts: joint vs pre-period reference
+scenario                  reference  category  months  K_ws_MAG  K_fixed  K_sales  x_mean  x_min
+      S0    joint PPML (manuscript) Duty-free      29         0        0        0  0.2217 0.0088
+      S0 reference fixed on 2018-19 Duty-free      29        21       20       20  1.3505 0.0472
+      S0    joint PPML (manuscript)       F&B      29        25       20       12  0.7604 0.3045
+      S0 reference fixed on 2018-19       F&B      29        25       22       17  0.8347 0.3332
+      S0    joint PPML (manuscript)    Retail      29        24       23       21  1.0155 0.2811
+      S0 reference fixed on 2018-19    Retail      29        25       22       22  1.1137 0.3080
+      S1    joint PPML (manuscript) Duty-free      29         0        0        0  0.1919 0.0078
+      S1 reference fixed on 2018-19 Duty-free      29        21       19       18  1.1291 0.0384
+      S1    joint PPML (manuscript)       F&B      29        24       16       10  0.7281 0.2914
+      S1 reference fixed on 2018-19       F&B      29        25       22       15  0.8057 0.3203
+      S1    joint PPML (manuscript)    Retail      29        24       23       22  1.0130 0.2788
+      S1 reference fixed on 2018-19    Retail      29        25       22       22  1.0979 0.2996
+      S2    joint PPML (manuscript) Duty-free      29         0        0        0  0.1582 0.0064
+      S2 reference fixed on 2018-19 Duty-free      29        20       18       16  0.8338 0.0384
+      S2    joint PPML (manuscript)       F&B      29        18       11        6  0.6150 0.2494
+      S2 reference fixed on 2018-19       F&B      29        22       17       12  0.7182 0.2847
+      S2    joint PPML (manuscript)    Retail      29        23       23       20  0.9439 0.2869
+      S2 reference fixed on 2018-19    Retail      29        24       22       21  1.0293 0.2996
+      S3    joint PPML (manuscript) Duty-free      29         0        0        0  0.1577 0.0064
+      S3 reference fixed on 2018-19 Duty-free      29        20       18       16  0.8301 0.0384
+      S3    joint PPML (manuscript)       F&B      29         5        2        1  0.4338 0.2129
+      S3 reference fixed on 2018-19       F&B      29         9        1        1  0.4707 0.2209
+      S3    joint PPML (manuscript)    Retail      29        24       19       12  0.7737 0.2875
+      S3 reference fixed on 2018-19    Retail      29        23       15       10  0.6887 0.2754
+      S4    joint PPML (manuscript) Duty-free      29         0        0        0  0.0778 0.0028
+      S4 reference fixed on 2018-19 Duty-free      29        11        4        3  0.3914 0.0151
+      S4    joint PPML (manuscript)       F&B      29         2        2        0  0.3294 0.1449
+      S4 reference fixed on 2018-19       F&B      29         2        1        1  0.3591 0.1688
+      S4    joint PPML (manuscript)    Retail      29        13        5        3  0.5249 0.1954
+      S4 reference fixed on 2018-19    Retail      29        11        6        2  0.5271 0.2125
+
+## 2b. Retail months that cross h/c between S2 and S3
+     ym   x_S2   x_S3  added_zero_rows  store_effects  month_effects  residual status
+2020-02 0.5209 0.5635          -0.0000         0.0777         0.0009   -0.0000 enters
+
+## 2c. Mean log contribution over 29 months
+          index    mean
+added_zero_rows -0.2729
+  store_effects  0.1034
+  month_effects -0.0015
+       residual -0.0000
+
+## 3a. Annual rent field over time (heuristic, IDs)
+            pattern  Duty-free  F&B  Retail
+always zero/missing          3   16       4
+               flat          3   39      10
+ too short to judge         12  113      48
+
+## 3d. Rent entries in the data dictionary
+                                      variable                                  definition                                                          construction_or_source                                                                                                interpretation_limit
+                                   annual_rent    Recorded field labelled annual rent cost          년간임대비용; first nonmissing value within ID-month in original input order Fixed component vs MAG vs expected total vs actual collection is UNVERIFIED. No observed contract type is inferred.
+                                  monthly_rent           Monthly-equivalent reference rent                                                                annual_rent / 12                                                         Accounting conversion, not observed invoice/payment timing.
+median_rent_sales_ratio / q75_rent_sales_ratio Distribution of reference rent/sales ratios                                   Declared first/median rent rule and weighting                Different weighting/construction answers a different descriptive question; no profit interpretation.
+                           sample (current FE)                 Estimation sample namespace                                                   original or passenger_matched                      Original uses A IDs; matched uses S IDs. Visible ID strings across packages are not join keys.
+                          outcome (current FE)           Log outcome or PPML sales outcome sales, transactions, avg_ticket; matched also passengers, intensity, pax_burden                           PPML sales estimates a conditional level mean; log OLS estimates a conditional log index.

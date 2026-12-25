@@ -1,0 +1,43 @@
+manuscript_item,output_files,scripts
+Table 2,results/sample/sample_flow_by_airport_category.csv,src/sample.py
+Table 3,results/selection/selection_counts_by_category.csv,src/selection.py
+Table 4,results/fe/all_annual_estimates.csv,src/estimation.py
+Table 5,results/traffic/year_fixed_effects_results.csv; results/fe/passenger_matched_annual_estimates.csv,src/traffic.py; src/estimation.py
+Table 6,results/monthly/annual_estimates.csv; results/holm/holm_six_comparisons.csv,src/monthly.py; src/holm.py
+Table 7,followup5/1_estimators.csv; results/fe/all_ppml_estimates.csv; results/sample/aggregate_period_recovery_indices.csv; results/sample/strict_balanced_log_FE_point_estimates.csv,followup5.py; src/estimation.py; src/sample.py
+Table 8,followup/t1_mag_counts.csv; followup5/1_estimators.csv; followup/t2_hstar.csv,followup/followup.py; followup5.py
+Table 9,followup/t1_mag_lowest.csv,followup/followup.py
+Table 10,followup/t3_scenarios.csv; followup/t1_mag_lowest.csv,followup/followup.py
+Table 11,followup/t2_rolling_selected.csv; followup/t2_hstar.csv,followup/followup.py
+Table 12,followup5/2a_cohort.csv; followup2/b_scenarios.csv,followup5.py; followup2/followup2.py
+Table 13,followup2/d_robustness.csv; followup2/d5_leave_one_out.csv; followup/t3_scenarios.csv,followup2/followup2.py; followup/followup.py
+Table 14,followup4/table14_intervals.csv,followup4.py
+Table B1,results/sample/sample_flow_by_airport_category.csv,src/sample.py
+Table B2,results/sample/category_year_support_coverage.csv,src/sample.py
+Table B3,results/selection/baseline_balance_numeric.csv,src/selection.py
+Table B4,results/selection/reestimated_sample_sensitivity.csv,src/selection.py
+Table B5,followup2/a1_gap_types.csv,followup2/followup2.py
+Table C1,results/sample/aggregate_period_recovery_indices.csv,src/sample.py
+Table C2,results/fe/all_annual_estimates.csv; results/fe/all_ppml_estimates.csv,src/estimation.py
+Table C3,results/fe/original_annual_contrasts.csv,src/estimation.py
+Table C4,results/fe/passenger_matched_annual_contrasts.csv,src/estimation.py
+Table D1,results/prices/cpi_sensitivity_summary.csv,src/prices.py
+Table D2,results/sample/rent_monthly_field_audit.csv; results/sample/rent_baseline_quantile_sensitivity.csv,src/sample.py
+Table E1,results/monthly/monthly_feasibility_summary.csv,src/monthly.py
+Table E2,results/monthly/analysis_sample_original_common.csv; results/monthly/analysis_sample_original_common_to_apr2022.csv; results/monthly/analysis_sample_original_main.csv; results/monthly/analysis_sample_weighted_common.csv; results/monthly/analysis_sample_weighted_common_to_apr2022.csv; results/monthly/analysis_sample_weighted_lastweek_truncated.csv; results/monthly/analysis_sample_weighted_native.csv; results/monthly/monthly_feasibility_summary.csv,src/monthly.py
+Table E3,results/monthly/monthly_feasibility_summary.csv; results/uncertainty/feasibility_uncertainty_selected.csv,src/monthly.py; src/uncertainty.py
+Table E4,results/uncertainty/feasibility_uncertainty_selected.csv,src/uncertainty.py
+Table F1,results/maps/annual_selected_with_uncertainty.csv; results/monthly/annual_estimates.csv,src/frontiers.py
+Table F2,followup/t5_response.csv,followup/followup.py
+Table F3,followup2/c_threshold_grid.csv,followup2/followup2.py
+Table F4,followup5/1_monthly_paths.csv,followup5.py
+Table F5,results/maps/feasibility_map_grid.csv,src/frontiers.py
+Table F6,followup/t1_mag_window.csv,followup/followup.py
+Table F7,results/traffic/year_fixed_effects_results.csv; results/monthly/annual_estimates.csv,src/traffic.py; src/monthly.py
+Table G1,followup3/f_airport.csv,followup3/followup3.py
+Table G2,followup3/g2_route_store_level.csv,followup_g2.py
+Table G3,followup3/h1_store_months.csv,followup3/followup3.py
+Table G4,followup3/h2_store_dist.csv,followup3/followup3.py
+Table G5,followup3/h3_store_blocks.csv,followup3/followup3.py
+Table G6,followup3/g1_intervals.csv; followup/t4_bootstrap.csv,followup3/followup3.py; followup/followup.py
+Table G7,followup3/g2_hstar_share.csv,followup3/followup3.py

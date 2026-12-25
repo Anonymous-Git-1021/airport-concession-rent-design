@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/10/901Y009/M/201801/201810/0/",
+    "file": "ecos_cpi_201801_201810.json",
+    "sha256": "c2b66054551695797abc7d6730d08e5f56715c5f1334a51377c1f58b10302d39",
+    "rows": 10,
+    "retrieved_utc": "2026-11-24T23:41:23.473655+00:00"
+  },
+  {
+    "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/10/901Y009/M/201811/201908/0/",
+    "file": "ecos_cpi_201811_201908.json",
+    "sha256": "b24cf3b806d534484d3d945ee1a44bc59839654a3508fa00aba3a3eed35b618f",
+    "rows": 10,
+    "retrieved_utc": "2026-11-24T23:41:22.797957+00:00"
+  },
+  {
+    "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/10/901Y009/M/201909/202006/0/",
+    "file": "ecos_cpi_201909_202006.json",
+    "sha256": "95ec0746178dd8607d68d421a83ff80f8745ac65b3a0983aac0ef316b4b6c402",
+    "rows": 10,
+    "retrieved_utc": "2026-11-24T23:41:23.003840+00:00"
+  },
+  {
+    "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/10/901Y009/M/202007/202104/0/",
+    "file": "ecos_cpi_202007_202104.json",
+    "sha256": "c5f1b1bc951e34fc43385dbcb8831b4468eb951a81edfbbb389cfa9adffcdfc4",
+    "rows": 10,
+    "retrieved_utc": "2026-11-24T23:41:27.695587+00:00"
+  },
+  {
+    "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/10/901Y009/M/202105/202202/0/",
+    "file": "ecos_cpi_202105_202202.json",
+    "sha256": "c4ef041295a29e904b7efb8b497d5e6c7082f43aff56032a745e33f1e01cf924",
+    "rows": 10,
+    "retrieved_utc": "2026-11-24T23:41:27.649085+00:00"
+  },
+  {
+    "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/10/901Y009/M/202203/202205/0/",
+    "file": "ecos_cpi_202203_202205.json",
+    "sha256": "267dd689bd776f919032bbe35d2a71733a63ddc79ecf85763acbcd9e55f1bf28",
+    "rows": 3,
+    "retrieved_utc": "2026-11-24T23:41:27.613463+00:00"
+  }
+]

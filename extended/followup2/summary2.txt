@@ -1,0 +1,110 @@
+
+## A1. Anatomy of missing cohort store-months
+                                 type  Duty-free  F&B  Retail
+   1 route with zero reported traffic         44  182      37
+2 interruption (store records resume)         31   30       9
+           3 after recorded lease end         77  434     110
+    4 after last record, within lease          4  463     158
+
+## A2. Last recorded month of cohort IDs that stop
+ period  Duty-free  F&B  Retail
+2019-12          2    2       1
+ 2020H1          1   25       5
+ 2020H2          0   13       4
+ 2021H1          0    5       5
+ 2021H2          2    4       1
+ 2022H1          0    1       0
+
+## A3. Largest one-month rise in missing share (screen for data breaks)
+  airport   month   rise
+Airport_A 2020-04 0.2292
+Airport_B 2020-04 0.1053
+Airport_C 2020-04 0.3448
+
+## B. Bracketing scenarios, linked December 2019 cohort, PPML
+                      scenario  category  months  K_ws  K_fixed  x_mean  x_min  zero_store_months
+       B0 observed months only Duty-free      29     0        0  0.2217 0.0088                  0
+       B0 observed months only       F&B      29    25       20  0.7604 0.3045                  0
+       B0 observed months only    Retail      29    24       23  1.0155 0.2811                  0
+       B1 zeros: interruptions Duty-free      29     0        0  0.1919 0.0078                 31
+       B1 zeros: interruptions       F&B      29    24       16  0.7281 0.2914                 30
+       B1 zeros: interruptions    Retail      29    24       23  1.0130 0.2788                  9
+     B2 zeros: + route closure Duty-free      29     0        0  0.1582 0.0064                 75
+     B2 zeros: + route closure       F&B      29    18       11  0.6150 0.2494                212
+     B2 zeros: + route closure    Retail      29    23       23  0.9439 0.2869                 46
+B3 zeros: + stops within lease Duty-free      29     0        0  0.1577 0.0064                 79
+B3 zeros: + stops within lease       F&B      29     5        2  0.4338 0.2129                675
+B3 zeros: + stops within lease    Retail      29    24       19  0.7737 0.2875                204
+ B4 zeros: + lease end unknown Duty-free      29     0        0  0.1577 0.0064                 79
+ B4 zeros: + lease end unknown       F&B      29     5        2  0.4338 0.2129                675
+ B4 zeros: + lease end unknown    Retail      29    24       19  0.7737 0.2875                204
+            B5 zeros: all gaps Duty-free      29     0        0  0.0778 0.0028                156
+            B5 zeros: all gaps       F&B      29     2        2  0.3294 0.1449               1109
+            B5 zeros: all gaps    Retail      29    13        5  0.5249 0.1954                314
+
+## C. ws-compatible months by threshold h/c
+       path  h_over_c  Duty-free  F&B  Retail
+main log FE    0.3000          1   27      28
+main log FE    0.4000          1   25      28
+main log FE    0.5000          0   25      26
+main log FE    0.5333          0   23      25
+main log FE    0.6000          0   19      24
+main log FE    0.7000          0   12      21
+main log FE    0.8000          0    8      17
+         B0    0.3000         12   29      28
+         B0    0.4000          3   26      27
+         B0    0.5000          0   26      26
+         B0    0.5333          0   25      24
+         B0    0.6000          0   23      23
+         B0    0.7000          0   18      23
+         B0    0.8000          0   12      21
+         B3    0.3000          4   27      28
+         B3    0.4000          0   14      27
+         B3    0.5000          0    9      25
+         B3    0.5333          0    5      24
+         B3    0.6000          0    2      23
+         B3    0.7000          0    1      18
+         B3    0.8000          0    1      12
+         B5    0.3000          0   15      27
+         B5    0.4000          0    6      21
+         B5    0.5000          0    2      13
+         B5    0.5333          0    2      13
+         B5    0.6000          0    2       8
+         B5    0.7000          0    1       4
+         B5    0.8000          0    0       3
+
+## D. Robustness
+             scenario  category  months  K_ws  K_fixed  x_mean  x_min
+              D0 main Duty-free      29     0        0  0.0353 0.0030
+              D0 main       F&B      29    23       15  0.6753 0.2725
+              D0 main    Retail      29    25       21  0.8333 0.2002
+D1 baseline 2019 only Duty-free      29     1        0  0.0416 0.0037
+D1 baseline 2019 only       F&B      29    18       11  0.6206 0.2525
+D1 baseline 2019 only    Retail      29    25       21  0.8025 0.1940
+D2 baseline 2018 only Duty-free      18     1        0  0.0559 0.0007
+D2 baseline 2018 only       F&B      29    24       19  0.7382 0.2849
+D2 baseline 2018 only    Retail      29    25       24  0.8902 0.4192
+D3 CPI-deflated sales Duty-free      29     0        0  0.0348 0.0029
+D3 CPI-deflated sales       F&B      29    23       13  0.6556 0.2719
+D3 CPI-deflated sales    Retail      29    25       21  0.8082 0.1998
+ D4 without Airport_A Duty-free      29     0        0  0.0266 0.0029
+ D4 without Airport_A       F&B      29     7        1  0.4097 0.1470
+ D4 without Airport_A    Retail      29    23       21  0.7712 0.1221
+ D4 without Airport_B Duty-free      23     1        1  0.0533 0.0011
+ D4 without Airport_B       F&B      29    24       16  0.6746 0.2550
+ D4 without Airport_B    Retail      29    26       25  0.8563 0.1306
+ D4 without Airport_C Duty-free      29     0        0  0.0804 0.0033
+ D4 without Airport_C       F&B      29    25       23  0.8252 0.3624
+ D4 without Airport_C    Retail      29    25       22  0.8577 0.4152
+
+## D5. Leave-one-ID-out range (own category)
+ category  K_ws_min  K_ws_max  K_fixed_min  K_fixed_max  x_min_min  x_min_max
+Duty-free         0         0            0            0     0.0016     0.0044
+      F&B        23        25           14           18     0.2681     0.2958
+   Retail        25        26           21           23     0.1873     0.2878
+
+## E. Placebo 2019 vs 2018 (64 IDs, months out of 12)
+ category  K_ws  K_fixed  K_sales_linked  x_min  x_mean
+Duty-free    12       12              10 0.7044  0.9420
+      F&B    12       12              12 0.8654  1.1404
+   Retail    12       12              11 0.7988  1.0961

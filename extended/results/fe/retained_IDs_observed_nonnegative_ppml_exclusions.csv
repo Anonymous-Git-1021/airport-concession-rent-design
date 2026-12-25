@@ -1,0 +1,2 @@
+﻿sample,reason,rows,ids,iteration
+retained_IDs_observed_nonnegative,negative or nonfinite observed sales: not imputed to zero,6,2,-1

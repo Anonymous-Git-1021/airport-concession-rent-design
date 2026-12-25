@@ -1,0 +1,11 @@
+{
+  "input_name": "year_fixed_effects_results.csv",
+  "input_sha256": "356c691c3bfe864e4a2417462a4cb78939aab3f9e4dc8b46671d9a89216c2283",
+  "input_rows": 327,
+  "tests": 6,
+  "raw_p_reproduction_max_abs_diff": 3.3306690738754696e-16,
+  "rejected_unadjusted_5pct": 1,
+  "rejected_holm_5pct": 0,
+  "method": "Holm step-down; two-sided t probabilities with stored full-design CR1 standard errors and df",
+  "limitation": "Adjusts the six reported comparisons only; does not repair sparse marginal inference or selection"
+}
